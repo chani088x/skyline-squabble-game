@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 349b46df270cd7d4c9cf54cb0c313da4, type: 3}
+  m_Name: Quest4_Items
+  m_EditorClassIdentifier: SkylineSquabble::SkylineSquabble.Gameplay.QuestDefinition
+  Title: "\uC90D\uACE0 \uC4F0\uAE30"
+  TitleEnglish: Pick Up and Use
+  Hint: "{UseItem} \uAC04\uC2DD\uC744 \uBA39\uC73C\uBA74 \uCCB4\uB825\uC774 \uB3CC\uC544\uC640\uC694"
+  HintEnglish: '{UseItem} Eating a snack restores health'
+  Objectives:
+  - Text: "\uC5F4\uC1E0 \uC90D\uAE30"
+    TextEnglish: Pick up the key
+    Event: 16
+    Device: 
+    DeviceValue: -1
+    Item: 0
+    MustHitOpponent: 0
+    Count: 1
+  - Text: "\uAC04\uC2DD \uBA39\uAE30"
+    TextEnglish: Eat the snack
+    Event: 17
+    Device: 
+    DeviceValue: -1
+    Item: 1
+    MustHitOpponent: 0
+    Count: 1

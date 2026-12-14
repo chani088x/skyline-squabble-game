@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f3838cdd9dd173e428f1abcd6d7ad12a, type: 3}
+  m_Name: TrainingQuests
+  m_EditorClassIdentifier: SkylineSquabble::SkylineSquabble.Gameplay.QuestLine
+  Quests:
+  - {fileID: 11400000, guid: d9fc649264df90e4eba7acf04d203822, type: 2}
+  - {fileID: 11400000, guid: d7ab3bc1681827340b22dba71ffc01e6, type: 2}
+  - {fileID: 11400000, guid: a32477bff47242341afec7c001536596, type: 2}
+  - {fileID: 11400000, guid: 9c7864b0e65d1ef48af753c6292e287a, type: 2}
+  - {fileID: 11400000, guid: b306463171f98604cb925e8851cd7b6c, type: 2}
+  - {fileID: 11400000, guid: 48417f22d9f6e074c92f1d02b51cee79, type: 2}

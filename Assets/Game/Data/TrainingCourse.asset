@@ -1,0 +1,215 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 71fdd91a00c2c324b96ca2099a0fd367, type: 3}
+  m_Name: TrainingCourse
+  m_EditorClassIdentifier: SkylineSquabble::SkylineSquabble.Gameplay.CourseLayout
+  Devices:
+  - Kind: 4
+    Name: start
+    Position: {x: 82, y: 34}
+    HalfSize: {x: 4.5, y: 4.5}
+    Link: -1
+    Latch: 0
+    Locked: 0
+    PathEnd: {x: 0, y: 0}
+    Speed: 0
+    PauseSeconds: 0
+    Item: 0
+  - Kind: 0
+    Name: plate
+    Position: {x: 86, y: 84}
+    HalfSize: {x: 3.6, y: 3.6}
+    Link: -1
+    Latch: 1
+    Locked: 0
+    PathEnd: {x: 0, y: 0}
+    Speed: 0
+    PauseSeconds: 0
+    Item: 0
+  - Kind: 1
+    Name: gate
+    Position: {x: 100, y: 40}
+    HalfSize: {x: 0.5, y: 6}
+    Link: 1
+    Latch: 0
+    Locked: 0
+    PathEnd: {x: 0, y: 0}
+    Speed: 0.8
+    PauseSeconds: 0
+    Item: 0
+  - Kind: 4
+    Name: gate-checkpoint
+    Position: {x: 110, y: 40}
+    HalfSize: {x: 4.5, y: 4.5}
+    Link: -1
+    Latch: 0
+    Locked: 0
+    PathEnd: {x: 0, y: 0}
+    Speed: 0
+    PauseSeconds: 0
+    Item: 0
+  - Kind: 5
+    Name: key
+    Position: {x: 128, y: 30}
+    HalfSize: {x: 3.5, y: 3.5}
+    Link: -1
+    Latch: 0
+    Locked: 0
+    PathEnd: {x: 0, y: 0}
+    Speed: 0
+    PauseSeconds: 0
+    Item: 0
+  - Kind: 5
+    Name: snack
+    Position: {x: 126, y: 47}
+    HalfSize: {x: 3.5, y: 3.5}
+    Link: -1
+    Latch: 0
+    Locked: 0
+    PathEnd: {x: 0, y: 0}
+    Speed: 0
+    PauseSeconds: 0
+    Item: 1
+  - Kind: 1
+    Name: locked-gate
+    Position: {x: 110, y: 55}
+    HalfSize: {x: 6, y: 0.5}
+    Link: -1
+    Latch: 0
+    Locked: 1
+    PathEnd: {x: 0, y: 0}
+    Speed: 0.8
+    PauseSeconds: 0
+    Item: 0
+  - Kind: 3
+    Name: moat
+    Position: {x: 118, y: 60}
+    HalfSize: {x: 17.5, y: 4.4}
+    Link: -1
+    Latch: 0
+    Locked: 0
+    PathEnd: {x: 0, y: 0}
+    Speed: 0
+    PauseSeconds: 0
+    Item: 0
+  - Kind: 2
+    Name: raft
+    Position: {x: 110, y: 60}
+    HalfSize: {x: 4.3, y: 4.5}
+    Link: -1
+    Latch: 0
+    Locked: 0
+    PathEnd: {x: 126, y: 60}
+    Speed: 5
+    PauseSeconds: 2.5
+    Item: 0
+  - Kind: 4
+    Name: far-bank
+    Position: {x: 129, y: 73}
+    HalfSize: {x: 4.5, y: 4.5}
+    Link: -1
+    Latch: 0
+    Locked: 0
+    PathEnd: {x: 0, y: 0}
+    Speed: 0
+    PauseSeconds: 0
+    Item: 0
+  - Kind: 5
+    Name: trophy
+    Position: {x: 129, y: 88}
+    HalfSize: {x: 3.5, y: 3.5}
+    Link: -1
+    Latch: 0
+    Locked: 0
+    PathEnd: {x: 0, y: 0}
+    Speed: 0
+    PauseSeconds: 0
+    Item: 2
+  ExtraBuildings:
+  - Position: {x: 70, y: 44}
+    Size: 0
+    Variant: 0
+    QuarterTurns: 0
+    TintIndex: 1
+  - Position: {x: 92, y: 66}
+    Size: 0
+    Variant: 1
+    QuarterTurns: 0
+    TintIndex: 3
+  - Position: {x: 72, y: 84}
+    Size: 1
+    Variant: 0
+    QuarterTurns: 0
+    TintIndex: 2
+  Fences:
+  - Center: {x: 64, y: 60}
+    HalfSize: {x: 0.5, y: 36.5}
+    Height: 3.4
+    Kind: 4
+    Variant: 0
+  - Center: {x: 136, y: 60}
+    HalfSize: {x: 0.5, y: 36.5}
+    Height: 3.4
+    Kind: 4
+    Variant: 0
+  - Center: {x: 100, y: 24}
+    HalfSize: {x: 36.5, y: 0.5}
+    Height: 3.4
+    Kind: 4
+    Variant: 0
+  - Center: {x: 100, y: 96}
+    HalfSize: {x: 36.5, y: 0.5}
+    Height: 3.4
+    Kind: 4
+    Variant: 0
+  - Center: {x: 100, y: 29.25}
+    HalfSize: {x: 0.5, y: 4.75}
+    Height: 3.4
+    Kind: 4
+    Variant: 0
+  - Center: {x: 100, y: 70.75}
+    HalfSize: {x: 0.5, y: 24.75}
+    Height: 3.4
+    Kind: 4
+    Variant: 0
+  - Center: {x: 102.25, y: 55}
+    HalfSize: {x: 1.75, y: 0.5}
+    Height: 3.4
+    Kind: 4
+    Variant: 0
+  - Center: {x: 125.75, y: 55}
+    HalfSize: {x: 9.75, y: 0.5}
+    Height: 3.4
+    Kind: 4
+    Variant: 0
+  - Center: {x: 110.25, y: 65}
+    HalfSize: {x: 9.75, y: 0.5}
+    Height: 3.4
+    Kind: 4
+    Variant: 0
+  - Center: {x: 133.75, y: 65}
+    HalfSize: {x: 1.75, y: 0.5}
+    Height: 3.4
+    Kind: 4
+    Variant: 0
+  Spawns:
+  - {x: 82, y: 34}
+  - {x: 72, y: 62}
+  ClosedRoadsX:
+  - 100
+  ClosedRoadsZ:
+  - 60
+  ClearBlocks:
+  - {x: 6, y: 5}
+  - {x: 7, y: 5}
+  - {x: 6, y: 6}
+  - {x: 7, y: 6}

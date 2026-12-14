@@ -1,0 +1,555 @@
+{
+ "pieces": [
+  {
+   "name": "pill-pink",
+   "kind": "pill",
+   "width": 688,
+   "height": 255,
+   "inset": [
+    19,
+    18,
+    33,
+    37
+   ],
+   "border": [
+    127,
+    128,
+    127,
+    127
+   ],
+   "levelled": -0.26
+  },
+  {
+   "name": "pill-cream",
+   "kind": "pill",
+   "width": 439,
+   "height": 204,
+   "inset": [
+    18,
+    18,
+    28,
+    36
+   ],
+   "border": [
+    102,
+    102,
+    102,
+    102
+   ],
+   "levelled": -2.82
+  },
+  {
+   "name": "pill-navy",
+   "kind": "pill",
+   "width": 298,
+   "height": 156,
+   "inset": [
+    17,
+    16,
+    25,
+    31
+   ],
+   "border": [
+    78,
+    78,
+    78,
+    78
+   ],
+   "levelled": -1.39
+  },
+  {
+   "name": "pill-green",
+   "kind": "pill",
+   "width": 292,
+   "height": 156,
+   "inset": [
+    17,
+    16,
+    26,
+    33
+   ],
+   "border": [
+    78,
+    78,
+    78,
+    78
+   ],
+   "levelled": -1.25
+  },
+  {
+   "name": "pill-red",
+   "kind": "pill",
+   "width": 292,
+   "height": 156,
+   "inset": [
+    17,
+    16,
+    26,
+    32
+   ],
+   "border": [
+    78,
+    78,
+    78,
+    78
+   ],
+   "levelled": -1.5
+  },
+  {
+   "name": "pill-grey",
+   "kind": "pill",
+   "width": 289,
+   "height": 155,
+   "inset": [
+    16,
+    17,
+    26,
+    31
+   ],
+   "border": [
+    77,
+    78,
+    77,
+    77
+   ],
+   "levelled": -1.26
+  },
+  {
+   "name": "pill-yellow",
+   "kind": "pill",
+   "width": 439,
+   "height": 204,
+   "inset": [
+    18,
+    18,
+    28,
+    36
+   ],
+   "border": [
+    102,
+    102,
+    102,
+    102
+   ],
+   "levelled": -2.82
+  },
+  {
+   "name": "chip-cream",
+   "kind": "pill",
+   "width": 655,
+   "height": 186,
+   "inset": [
+    18,
+    19,
+    29,
+    37
+   ],
+   "border": [
+    93,
+    93,
+    93,
+    93
+   ],
+   "levelled": -1.39
+  },
+  {
+   "name": "profile-card",
+   "kind": "pill",
+   "width": 666,
+   "height": 258,
+   "inset": [
+    18,
+    18,
+    30,
+    38
+   ],
+   "border": [
+    129,
+    129,
+    129,
+    129
+   ],
+   "levelled": -3.93
+  },
+  {
+   "name": "gem-counter",
+   "kind": "pill",
+   "width": 515,
+   "height": 222,
+   "inset": [
+    18,
+    18,
+    32,
+    38
+   ],
+   "border": [
+    111,
+    111,
+    111,
+    111
+   ],
+   "levelled": -2.57
+  },
+  {
+   "name": "disc-cream",
+   "kind": "disc",
+   "width": 230,
+   "height": 239,
+   "inset": [
+    20,
+    20,
+    32,
+    39
+   ],
+   "border": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "levelled": 0.0
+  },
+  {
+   "name": "disc-pink",
+   "kind": "disc",
+   "width": 180,
+   "height": 185,
+   "inset": [
+    22,
+    17,
+    28,
+    34
+   ],
+   "border": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "levelled": 0.0
+  },
+  {
+   "name": "disc-navy",
+   "kind": "disc",
+   "width": 180,
+   "height": 188,
+   "inset": [
+    18,
+    17,
+    27,
+    33
+   ],
+   "border": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "levelled": 0.0
+  },
+  {
+   "name": "panel-cream",
+   "kind": "panel",
+   "width": 644,
+   "height": 378,
+   "inset": [
+    18,
+    18,
+    21,
+    33
+   ],
+   "border": [
+    94,
+    109,
+    97,
+    94
+   ],
+   "levelled": 0.0
+  },
+  {
+   "name": "panel-navy",
+   "kind": "panel",
+   "width": 644,
+   "height": 378,
+   "inset": [
+    18,
+    18,
+    21,
+    33
+   ],
+   "border": [
+    94,
+    109,
+    97,
+    94
+   ],
+   "levelled": 0.0
+  },
+  {
+   "name": "panel-pink",
+   "kind": "panel",
+   "width": 644,
+   "height": 378,
+   "inset": [
+    18,
+    18,
+    21,
+    33
+   ],
+   "border": [
+    94,
+    109,
+    97,
+    94
+   ],
+   "levelled": 0.0
+  },
+  {
+   "name": "panel-yellow",
+   "kind": "panel",
+   "width": 644,
+   "height": 378,
+   "inset": [
+    18,
+    18,
+    21,
+    33
+   ],
+   "border": [
+    94,
+    109,
+    97,
+    94
+   ],
+   "levelled": 0.0
+  },
+  {
+   "name": "disc-back",
+   "kind": "disc",
+   "width": 170,
+   "height": 182,
+   "inset": [
+    16,
+    15,
+    19,
+    30
+   ],
+   "border": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "levelled": 0.0
+  },
+  {
+   "name": "disc-close",
+   "kind": "disc",
+   "width": 171,
+   "height": 182,
+   "inset": [
+    16,
+    15,
+    20,
+    30
+   ],
+   "border": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "levelled": 0.0
+  },
+  {
+   "name": "bar-track",
+   "kind": "pill",
+   "width": 376,
+   "height": 149,
+   "inset": [
+    17,
+    19,
+    17,
+    33
+   ],
+   "border": [
+    74,
+    75,
+    74,
+    74
+   ],
+   "levelled": 0.0
+  },
+  {
+   "name": "slider-track",
+   "kind": "pill",
+   "width": 432,
+   "height": 102,
+   "inset": [
+    18,
+    19,
+    18,
+    32
+   ],
+   "border": [
+    51,
+    51,
+    51,
+    51
+   ],
+   "levelled": 0.0
+  },
+  {
+   "name": "slider-knob",
+   "kind": "disc",
+   "width": 142,
+   "height": 158,
+   "inset": [
+    18,
+    18,
+    18,
+    33
+   ],
+   "border": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "levelled": 0.0
+  },
+  {
+   "name": "check-on",
+   "kind": "disc",
+   "width": 161,
+   "height": 166,
+   "inset": [
+    16,
+    17,
+    21,
+    29
+   ],
+   "border": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "levelled": 0.0
+  },
+  {
+   "name": "check-off",
+   "kind": "disc",
+   "width": 160,
+   "height": 166,
+   "inset": [
+    17,
+    17,
+    21,
+    30
+   ],
+   "border": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "levelled": 0.0
+  },
+  {
+   "name": "toggle-on",
+   "kind": "pill",
+   "width": 240,
+   "height": 147,
+   "inset": [
+    16,
+    16,
+    21,
+    30
+   ],
+   "border": [
+    73,
+    74,
+    73,
+    73
+   ],
+   "levelled": 0.0
+  },
+  {
+   "name": "toggle-off",
+   "kind": "pill",
+   "width": 242,
+   "height": 146,
+   "inset": [
+    16,
+    16,
+    20,
+    29
+   ],
+   "border": [
+    73,
+    73,
+    73,
+    73
+   ],
+   "levelled": 0.0
+  },
+  {
+   "name": "field",
+   "kind": "pill",
+   "width": 520,
+   "height": 159,
+   "inset": [
+    16,
+    16,
+    20,
+    30
+   ],
+   "border": [
+    79,
+    80,
+    79,
+    79
+   ],
+   "levelled": 0.0
+  },
+  {
+   "name": "badge-alert",
+   "kind": "disc",
+   "width": 162,
+   "height": 174,
+   "inset": [
+    16,
+    17,
+    19,
+    30
+   ],
+   "border": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "levelled": 0.0
+  },
+  {
+   "name": "badge-pink",
+   "kind": "disc",
+   "width": 163,
+   "height": 173,
+   "inset": [
+    16,
+    16,
+    20,
+    30
+   ],
+   "border": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "levelled": 0.0
+  }
+ ]
+}

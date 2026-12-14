@@ -1,0 +1,15 @@
+{
+  "_doc": "In-game products (story 119, C4). The shop does not exist yet: the one entry is an example, marked example=true, which the server sells only on Steam's sandbox. Prices are in the currency's smallest unit (USD cents). grants: entitlements are kept for good, currency is added up.",
+  "products": [
+    {
+      "id": "example-coins-100",
+      "example": true,
+      "steamItemId": 1001,
+      "googleProductId": "example_coins_100",
+      "description": "100 coins (example)",
+      "prices": { "USD": 99 },
+      "consumable": true,
+      "grants": { "currency": { "coins": 100 } }
+    }
+  ]
+}

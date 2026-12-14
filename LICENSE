@@ -1,0 +1,25 @@
+Skyline Squabble
+Copyright (c) 2026 Skyline Squabble Team. All rights reserved.
+
+This repository holds two kinds of material under different terms.
+The source can be read here, but this is not an open source project.
+
+
+1. GAME CONTENT: ALL RIGHTS RESERVED
+
+The game Skyline Squabble and everything made for it: source code, scenes,
+prefabs, data, models, images, animations, documents and build scripts.
+This is everything not listed in section 2.
+
+No license is granted. Nobody may copy, modify, distribute or publish any
+part of it, or submit any part of it as their own work (coursework
+included), without written permission from the copyright holder. Being
+able to view or fork this repository on GitHub grants no other license.
+
+
+2. THIRD-PARTY MATERIAL
+
+Fonts, music and sound effects by other authors, in Assets/ThirdParty/,
+keep their own licenses, listed with their sources
+in THIRD-PARTY-NOTICES.md. Assets/TutorialInfo/ and Assets/Readme.asset
+came with Unity's project template.

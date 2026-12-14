@@ -1,0 +1,79 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b7d2ffc8b16feda49951f9d407c6d5f9, type: 3}
+  m_Name: DefenceConfig
+  m_EditorClassIdentifier: SkylineSquabble::SkylineSquabble.AI.DefenceConfig
+  Enabled: 1
+  TankCount: 6
+  RespawnSeconds: 25
+  WreckSeconds: 10
+  PatrolSpeed: 7
+  ChaseSpeed: 12
+  TurnDegreesPerSecond: 240
+  Acceleration: 30
+  AgentRadius: 1.6
+  AgentHeight: 2.4
+  WaypointReach: 4
+  PatrolPauseSeconds: 1.2
+  PatrolBlocksMin: 1
+  PatrolBlocksMax: 3
+  ViewRange: 75
+  ViewAngleDegrees: 110
+  EyeHeight: 2.2
+  TargetHeight: 5
+  NearSightGain: 2.6
+  FarSightGain: 0.7
+  AwarenessDecay: 0.35
+  SuspiciousAt: 0.2
+  SenseInterval: 0.15
+  SmallImpactNoise: 70
+  MediumImpactNoise: 95
+  LargeImpactNoise: 120
+  LandingNoise: 45
+  DashNoise: 30
+  SlapNoise: 35
+  CrumbleNoise: 60
+  LoseSightSeconds: 2.5
+  SearchSeconds: 7
+  InvestigateSeconds: 5
+  SearchTurnDegreesPerSecond: 70
+  RadioRange: 160
+  ReportMaxAgeSeconds: 6
+  FireRange: 55
+  FireIntervalSeconds: 3.5
+  ShellSeconds: 1.4
+  ShellArcHeight: 9
+  ShellRadius: 3.2
+  ShellDamage: 3
+  SquashExtraRadius: 0.8
+  SquashMaxMonsterHeight: 2
+  KnockSpeed: 16
+  RubbleSeconds: 14
+  RubbleRadiusFactor: 0.42
+  MaxRubble: 10
+  Roles:
+  - Name: Gunner
+    AngleDegrees: 0
+    Radius: 30
+    Fires: 1
+  - Name: FlankLeft
+    AngleDegrees: 105
+    Radius: 26
+    Fires: 1
+  - Name: FlankRight
+    AngleDegrees: -105
+    Radius: 26
+    Fires: 1
+  - Name: Spotter
+    AngleDegrees: 180
+    Radius: 46
+    Fires: 0

@@ -1,0 +1,30 @@
+{
+    "name": "SkylineSquabble.Tests.EditMode",
+    "rootNamespace": "SkylineSquabble.Tests",
+    "references": [
+        "SkylineSquabble",
+        "UnityEngine.TestRunner",
+        "UnityEditor.TestRunner",
+        "Unity.Timeline",
+        "Cinemachine",
+        "Unity.ProBuilder",
+        "SkylineSquabble.Editor",
+        "Unity.Netcode.Runtime",
+        "Unity.Collections"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": true,
+    "precompiledReferences": [
+        "nunit.framework.dll"
+    ],
+    "autoReferenced": false,
+    "defineConstraints": [
+        "UNITY_INCLUDE_TESTS"
+    ],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

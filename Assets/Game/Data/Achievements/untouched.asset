@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c980ffe742fdcd2409812d796af4b1e6, type: 3}
+  m_Name: untouched
+  m_EditorClassIdentifier: SkylineSquabble::SkylineSquabble.Gameplay.AchievementDefinition
+  Id: untouched
+  Title: "\uD760\uC9D1 \uD558\uB098 \uC5C6\uC774"
+  TitleEnglish: Not a Scratch
+  Description: "\uCCB4\uB825\uC744 \uC783\uC9C0 \uC54A\uACE0 \uD55C \uD310 \uC774\uAE30\uAE30"
+  DescriptionEnglish: Win a round at full health
+  Kind: 4
+  Target: 1

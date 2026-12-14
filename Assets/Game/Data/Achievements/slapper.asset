@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c980ffe742fdcd2409812d796af4b1e6, type: 3}
+  m_Name: slapper
+  m_EditorClassIdentifier: SkylineSquabble::SkylineSquabble.Gameplay.AchievementDefinition
+  Id: slapper
+  Title: "\uB530\uADC0 \uC7A5\uC778"
+  TitleEnglish: Slap Artist
+  Description: "\uB530\uADC0 20\uBC88 \uB9DE\uD788\uAE30"
+  DescriptionEnglish: Land 20 slaps
+  Kind: 3
+  Target: 20

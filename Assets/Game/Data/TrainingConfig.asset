@@ -1,0 +1,336 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 72745cf7fe8f7694c884346aae57feac, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: SkylineSquabble::SkylineSquabble.Gameplay.GameConfig
+  CountdownSeconds: 3
+  MatchSeconds: 150
+  MaxHealth: 100
+  RoundsToWinSet: 2
+  NextRoundDelaySeconds: 5
+  MapLoadWaitSeconds: 20
+  MapIntroLeadSeconds: 0.8
+  MapIntroCitySeconds: 3
+  MapIntroTurnDegrees: 360
+  MapIntroGimmickSeconds: 2.5
+  MapIntroEyeDistance: 175
+  MapIntroEyeHeight: 72
+  MapIntroLookHeight: 22
+  MapIntroGimmickDistance: 95
+  MapIntroGimmickLift: 8
+  MapIntroGimmickPush: 0.1
+  OnlineCreditMinimumSeconds: 15
+  RoundCountCap: 30
+  UseCityLayout: 1
+  CitySeed: 20261110
+  ArenaHalfSize: 196
+  SpawnPoint: {x: -60, y: -60}
+  SpawnMinSeparation: 90
+  SpawnMaxSeparation: 220
+  MonsterScale: 2
+  MonsterRadius: 3
+  MoveSpeed: 14
+  Acceleration: 90
+  DashSpeed: 42
+  DashSeconds: 0.18
+  DashCooldownSeconds: 1.3
+  JumpSpeed: 30
+  AirJumpSpeed: 26
+  JumpGravity: 70
+  JumpCutFactor: 0.45
+  MaxAirJumps: 1
+  AirAcceleration: 45
+  JumpBufferSeconds: 0.12
+  BlastDodgeHeight: 3.5
+  SlapReachHeight: 8
+  Course: {fileID: 11400000, guid: eb4ea21ab19a1064eaa413056360ca00, type: 2}
+  Endless: 1
+  TrainingDummy: 1
+  DummyRegenPerSecond: 8
+  StartHealth: 80
+  DoorPassableAt: 0.9
+  DoorKeyReach: 1.5
+  DeviceTriggerMaxHeight: 0.6
+  SnackHeal: 25
+  GroundItems: 0
+  GroundItemFirstSeconds: 10
+  GroundItemIntervalSeconds: 8
+  GroundItemMax: 6
+  GroundItemSpacing: 8
+  GroundItemOpenGroundShare: 0.25
+  GroundItemRadius: 1.5
+  GroundItemPickupMaxHeight: 2
+  SnackHeals:
+  - 12
+  - 20
+  - 35
+  SnackWeights:
+  - 5
+  - 3.5
+  - 1.5
+  SnackEatSeconds: 0.8
+  AiSnackSeekRange: 20
+  AiEatBelowHealthShare: 0.5
+  AiEatSafeDistance: 25
+  AiSlapTurnSeconds: 0.2
+  WeaponWeights:
+  - 2.5
+  - 2.5
+  WheelTicketWeight: 1.2
+  HandItemSeconds: 15
+  HammerUses: 4
+  HammerDamage: 14
+  HammerRange: 12
+  HammerReachHeight: 4
+  HammerCooldownSeconds: 0.6
+  HammerStunSeconds: 0.3
+  HammerKnockbackSpeed: 26
+  WaterShots: 8
+  WaterDamage: 4
+  WaterIntervalSeconds: 0.35
+  WaterRange: 35
+  WaterHitRadius: 1.5
+  WaterFlightBaseSeconds: 0.08
+  WaterFlightSecondsPerMeter: 0.006
+  WaterArcHeight: 0
+  WaterStunSeconds: 0.05
+  WaterKnockbackSpeed: 6
+  WaterMuzzleHeight: 5
+  WaterBodyHeight: 8
+  WaterStreamRadius: 1
+  AiWeaponSeekRange: 30
+  HugeBuildings: 1
+  HugeSpec:
+    GrabSeconds: 2.5
+    CarrySpeedMultiplier: 0.45
+    Damage: 45
+    BlastRadius: 16
+    MaxRange: 30
+    FootprintHalfSize: 7
+    Height: 40
+    FlightBaseSeconds: 0.653
+    FlightSecondsPerMeter: 0.0204
+  HugeRegrowSeconds: 60
+  AiHugeBuildingScore: 40
+  FerrisWheel: 0
+  CompactWheelHome: {x: 0, y: 0}
+  CompactWheelAlongX: 0
+  WheelRadius: 18
+  WheelStandHalfWidth: 3.5
+  WheelHalfThickness: 2
+  WheelReachFactor: 0.8
+  WheelBoardReach: 2
+  WheelRideHeight: 36
+  WheelSpeedFactor: 1.8
+  WheelTurnDegreesPerSecond: 90
+  WheelMonsterDamage: 35
+  WheelKnockbackSpeed: 30
+  WheelStunSeconds: 0.6
+  WheelDurability: 100
+  WheelBuildingWear: 17
+  WheelMonsterWear: 50
+  WheelRiderHitWearFactor: 2
+  WheelRehitSeconds: 1.5
+  WheelRollSeconds: 6
+  WheelRespawnSeconds: 45
+  SeaZone: 0
+  SeaStages:
+  - StartsAt: 90
+    Seconds: 24
+    Radius: 110
+  - StartsAt: 60
+    Seconds: 18
+    Radius: 60
+  - StartsAt: 42
+    Seconds: 18
+    Radius: 30
+  SeaWarnSeconds: 10
+  SeaDamagePerSecond: 4
+  SeaHurtNoteSeconds: 1
+  SeaFinalOffset: 8
+  AiSeaMargin: 12
+  AiWheelSeekRange: 60
+  Rage: 0
+  RageHealth: 30
+  RageDamageFactor: 1.4
+  RageMoveFactor: 1.35
+  RageGrabSpeedFactor: 1.5
+  TutorialMoveMetres: 12
+  TutorialLookDegrees: 90
+  TutorialShowSeconds: 2.5
+  TutorialPauseSeconds: 0.8
+  TutorialItemMetres: 10
+  TutorialFoeMetres: 6
+  TutorialWeaponFoeMetres: 9
+  TutorialSnackHealthShare: 0.7
+  TankGrabSeconds: 0.4
+  TankHalfLength: 2.5
+  TankShots: 5
+  TankShotIntervalSeconds: 0.6
+  TankShotDamage: 1
+  TankShotBlastRadius: 4
+  TankShotRange: 50
+  TankShotFlightBaseSeconds: 0.3
+  TankShotFlightSecondsPerMeter: 0.012
+  TankShotArcHeight: 4
+  TankShotStunSeconds: 0
+  TankShotKnockbackSpeed: 8
+  TankCarrySpeedMultiplier: 0.85
+  AiTankSeekRange: 30
+  GrabReach: 4
+  GrabAimSlack: 0.3
+  GrabAimLeeway: 1.5
+  ThrowRecoverySeconds: 0.18
+  SlapRange: 8.5
+  SlapFrontRange: 11
+  SlapFrontHalfAngle: 60
+  SlapDamage: 7
+  SlapCooldownSeconds: 0.7
+  SlapKnockbackSpeed: 24
+  SlapStunSeconds: 0.25
+  HitStunSeconds: 0.4
+  BlastKnockbackSpeed: 30
+  KnockbackDecay: 60
+  BlastEdgeDamageFactor: 0.5
+  BlastBuildingRadiusFactor: 0.65
+  DirectHitRadius: 3.5
+  DirectHitMaxHeight: 9
+  DirectHitMinProgress: 0.3
+  ThrowBlockPadding: 1.5
+  ShotBlockPadding: 0.5
+  StrikeLineHeight: 3
+  ShellBreakMaxSize: 0
+  ThrowGravity: 90
+  CarryHeight: 11
+  RegrowSeconds: 30
+  Specs:
+  - GrabSeconds: 0.25
+    CarrySpeedMultiplier: 0.92
+    Damage: 12
+    BlastRadius: 6.5
+    MaxRange: 60
+    FootprintHalfSize: 3
+    Height: 6.5
+    FlightBaseSeconds: 0.367
+    FlightSecondsPerMeter: 0.0131
+  - GrabSeconds: 0.5
+    CarrySpeedMultiplier: 0.78
+    Damage: 22
+    BlastRadius: 8.5
+    MaxRange: 50
+    FootprintHalfSize: 4
+    Height: 13
+    FlightBaseSeconds: 0.408
+    FlightSecondsPerMeter: 0.0147
+  - GrabSeconds: 0.9
+    CarrySpeedMultiplier: 0.6
+    Damage: 36
+    BlastRadius: 11.5
+    MaxRange: 40
+    FootprintHalfSize: 5
+    Height: 24
+    FlightBaseSeconds: 0.449
+    FlightSecondsPerMeter: 0.0163
+  HalfLayout:
+  - Position: {x: -22.5, y: 22.5}
+    Size: 0
+    Variant: 0
+    QuarterTurns: 0
+    TintIndex: 0
+  - Position: {x: -13.5, y: 22.5}
+    Size: 1
+    Variant: 0
+    QuarterTurns: 0
+    TintIndex: 0
+  - Position: {x: -4.5, y: 22.5}
+    Size: 0
+    Variant: 0
+    QuarterTurns: 0
+    TintIndex: 0
+  - Position: {x: 4.5, y: 22.5}
+    Size: 2
+    Variant: 0
+    QuarterTurns: 0
+    TintIndex: 0
+  - Position: {x: -22.5, y: 13.5}
+    Size: 1
+    Variant: 0
+    QuarterTurns: 0
+    TintIndex: 0
+  - Position: {x: -4.5, y: 13.5}
+    Size: 2
+    Variant: 0
+    QuarterTurns: 0
+    TintIndex: 0
+  - Position: {x: 13.5, y: 13.5}
+    Size: 0
+    Variant: 0
+    QuarterTurns: 0
+    TintIndex: 0
+  - Position: {x: -22.5, y: 4.5}
+    Size: 0
+    Variant: 0
+    QuarterTurns: 0
+    TintIndex: 0
+  - Position: {x: -13.5, y: 4.5}
+    Size: 2
+    Variant: 0
+    QuarterTurns: 0
+    TintIndex: 0
+  - Position: {x: 13.5, y: 4.5}
+    Size: 1
+    Variant: 0
+    QuarterTurns: 0
+    TintIndex: 0
+  - Position: {x: 22.5, y: 4.5}
+    Size: 0
+    Variant: 0
+    QuarterTurns: 0
+    TintIndex: 0
+  Ai:
+    ReactionSeconds: 0.4
+    DodgeChance: 0.6
+    AimErrorRadius: 4.1
+    ThrowDelaySeconds: 1
+    LeadFactor: 0.6
+    RetargetSeconds: 1.5
+    DodgeDashChance: 0.35
+    ThreatMargin: 1.2
+    DistanceWeight: 1
+    SmallBuildingScore: 6
+    MediumBuildingScore: 5
+    LargeBuildingScore: 1.5
+    PreferredRangeFactor: 0.8
+    StuckSeconds: 0.7
+    StuckDistance: 0.6
+    SidestepSeconds: 0.5
+    DodgeJumpChance: 0.4
+    DodgeJumpLeadSeconds: 0.42
+  QuickMatchPlayers: 4
+  LobbyPollSeconds: 2
+  LobbyHeartbeatSeconds: 15
+  LobbyMergeSeconds: 6
+  RoomListSeconds: 3
+  QuitLeaveSeconds: 3
+  HostScoreWeights:
+    PerCore: 2
+    CoreCap: 16
+    PerGigahertz: 6
+    GigahertzCap: 5
+    PerMemoryGigabyte: 1
+    MemoryCap: 32
+    PerGraphicsGigabyte: 2
+    GraphicsCap: 12
+    DesktopBonus: 40
+    BatteryPenalty: 25
+  Maps:
+  - {fileID: 11400000, guid: 95f0f944faf87d84bbd41b2e75817494, type: 2}

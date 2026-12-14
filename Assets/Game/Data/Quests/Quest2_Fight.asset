@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 349b46df270cd7d4c9cf54cb0c313da4, type: 3}
+  m_Name: Quest2_Fight
+  m_EditorClassIdentifier: SkylineSquabble::SkylineSquabble.Gameplay.QuestDefinition
+  Title: "\uB358\uC9C0\uACE0 \uB54C\uB9AC\uAE30"
+  TitleEnglish: Throw and Slap
+  Hint: "{Action} \uAC74\uBB3C\uC744 \uBF51\uC544 \uB358\uC9C0\uACE0, \uAC00\uAE4C\uC774\uC11C\uB294
+    \uB54C\uB824\uC694"
+  HintEnglish: '{Action} Pull up a building and throw it; up close, slap'
+  Objectives:
+  - Text: "\uAC74\uBB3C\uC744 \uB358\uC838 \uD5C8\uC218\uC544\uBE44 \uB9DE\uD788\uAE30"
+    TextEnglish: Hit the dummy with a building
+    Event: 6
+    Device: 
+    DeviceValue: -1
+    Item: -1
+    MustHitOpponent: 1
+    Count: 1
+  - Text: "\uD5C8\uC218\uC544\uBE44 \uB54C\uB9AC\uAE30"
+    TextEnglish: Slap the dummy
+    Event: 10
+    Device: 
+    DeviceValue: -1
+    Item: -1
+    MustHitOpponent: 0
+    Count: 1

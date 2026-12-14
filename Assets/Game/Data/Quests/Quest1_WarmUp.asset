@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 349b46df270cd7d4c9cf54cb0c313da4, type: 3}
+  m_Name: Quest1_WarmUp
+  m_EditorClassIdentifier: SkylineSquabble::SkylineSquabble.Gameplay.QuestDefinition
+  Title: "\uBAB8 \uD480\uAE30"
+  TitleEnglish: Warm Up
+  Hint: "{Jump} \uC810\uD504  \xB7  {Dash} \uB300\uC2DC"
+  HintEnglish: "{Jump} Jump  \xB7  {Dash} Dash"
+  Objectives:
+  - Text: "\uC810\uD504\uD558\uAE30"
+    TextEnglish: Jump
+    Event: 11
+    Device: 
+    DeviceValue: -1
+    Item: -1
+    MustHitOpponent: 0
+    Count: 3
+  - Text: "\uB300\uC2DC\uD558\uAE30"
+    TextEnglish: Dash
+    Event: 1
+    Device: 
+    DeviceValue: -1
+    Item: -1
+    MustHitOpponent: 0
+    Count: 2

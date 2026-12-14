@@ -1,0 +1,34 @@
+{
+  "_doc": "The game values the server checks with (story 119). They mirror the game's own: PlayerExperience, GameConfig.RoundCountCap, GameSettings.MaxRecord, AchievementTracker.MaxCount and the AchievementKind enum, whose order the achievement counts follow. Change both sides together.",
+  "experience": {
+    "forPlaying": 20,
+    "forWinning": 100,
+    "perHit": 10,
+    "perSlap": 5,
+    "most": 99999999
+  },
+  "roundCountCap": 30,
+  "maxRecord": 999999,
+  "achievementMaxCount": 9999,
+  "achievementKinds": ["RoundsWon", "SetsWon", "ThrowHits", "Slaps", "PerfectRounds", "LargeThrowHits", "TrainingFinished", "HardWins"],
+  "rounds": {
+    "_doc": "An online round is rewarded only when the players' reports agree: at once when every player has reported, or when the window closes if at least minAgreeingReports reports are in and all match. rewardedPerDay is how many online rounds a player is rewarded for in one day (UTC); two accounts that agree on rounds nobody played earn no more than that.",
+    "minPlayers": 2,
+    "maxPlayers": 4,
+    "reportWindowSeconds": 600,
+    "minAgreeingReports": 2,
+    "rewardedPerDay": 400
+  },
+  "solo": {
+    "_doc": "A round against the AI has no one to check it against, so it is taken on the player's word within the per-round caps and this many a day. rewarded=false gives solo rounds nothing on the server.",
+    "rewarded": true,
+    "roundsPerDay": 200
+  },
+  "import": {
+    "_doc": "The one-time move of a device save onto the server. The device save is not trusted: each value is cut to these before it is added.",
+    "experienceMost": 99999999,
+    "recordMost": 999999,
+    "achievementMost": 9999
+  },
+  "requestBodyMost": 16384
+}

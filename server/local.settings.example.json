@@ -1,0 +1,17 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "FUNCTIONS_WORKER_RUNTIME": "node",
+    "AzureWebJobsStorage": "UseDevelopmentStorage=true",
+    "GAME_STORAGE": "UseDevelopmentStorage=true",
+    "UNITY_PROJECT_ID": "<Unity Dashboard > Project Details > Project ID>",
+    "UNITY_ISSUER": "https://player-auth.services.api.unity.com",
+    "UNITY_JWKS_URL": "https://player-auth.services.api.unity.com/.well-known/jwks.json",
+    "STEAM_APP_ID": "<Steam App ID>",
+    "STEAM_PUBLISHER_KEY": "<Steamworks publisher Web API key - secret>",
+    "STEAM_SANDBOX": "true",
+    "STEAM_TICKET_IDENTITY": "skyline-squabble-server",
+    "GOOGLE_PACKAGE_NAME": "<Android package name>",
+    "GOOGLE_SERVICE_ACCOUNT": "<service account JSON on one line - secret>"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "name": "skyline-squabble-server",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Skyline Squabble data and security checks (story 119). Not wired into the game.",
+  "type": "module",
+  "main": "dist/src/functions/*.js",
+  "scripts": {
+    "build": "tsc",
+    "check": "tsc -p tsconfig.check.json",
+    "test": "vitest run",
+    "start": "func start",
+    "azurite": "azurite --silent --location .azurite --skipApiVersionCheck",
+    "smoke": "node dist/scripts/smoke.js"
+  },
+  "dependencies": {
+    "@azure/data-tables": "^13.3.2",
+    "@azure/functions": "^4.17.1",
+    "jose": "^6.3.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "azure-functions-core-tools": "^4.17.0",
+    "azurite": "^3.38.0",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}

@@ -1,0 +1,12 @@
+.azurite/
+test/
+scripts/
+dist/scripts/
+*.ts
+*.map
+!dist/**
+tsconfig.json
+tsconfig.check.json
+local.settings.example.json
+local.settings.json
+README.md
