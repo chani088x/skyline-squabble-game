@@ -246,6 +246,16 @@ namespace SkylineSquabble.AutoTest
                         SelectStory129(scenario, ref routine);
                     }
 
+                    if (routine == null)
+                    {
+                        SelectViewTurn(scenario, ref routine);
+                    }
+
+                    if (routine == null)
+                    {
+                        SelectStory132(scenario, ref routine);
+                    }
+
                     break;
             }
         }

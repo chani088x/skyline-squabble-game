@@ -182,6 +182,8 @@ namespace SkylineSquabble.App
         public const string CreditsSoundValue = "Kenney (kenney.nl), CC0";
         public const string CreditsMusicValue = "Juhani Junkala, 5 Chiptunes (Action), CC0";
         public const string CreditsEngineValue = "Unity 6";
+        public static string CreditsModel => L("헬기 모델", "Helicopter model");
+        public const string CreditsModelValue = "Low Poly Helicopter, antonmoek, CC BY 4.0";
         public const string VersionFormat = "v{0}";
 
         public static string WatchIntro => L("오프닝 보기", "Watch Intro");

@@ -188,10 +188,23 @@ namespace SkylineSquabble.AutoTest
             if (_lookTarget.HasValue && Flow != null && View.InSession)
             {
                 Vector3 to = new Vector3(_lookTarget.Value.x, _lookHeight, _lookTarget.Value.y) - View.MainCamera.transform.position;
-                float yaw = BearingBehindTheMonster(_lookTarget.Value, Mathf.Atan2(to.x, to.z) * Mathf.Rad2Deg);
+                float fromCamera = Mathf.Atan2(to.x, to.z) * Mathf.Rad2Deg;
                 float pitch = Mathf.Atan2(to.y, new Vector2(to.x, to.z).magnitude) * Mathf.Rad2Deg;
                 float vertical = (pitch - Flow.LocalInput.Pitch) * (Flow.LocalInput.InvertLook ? -1f : 1f);
-                delta += new Vector2(Mathf.DeltaAngle(Flow.LocalInput.Yaw, yaw), vertical) * (0.45f / Flow.LocalInput.MouseSensitivity);
+
+                // The turn the mouse holds is the one asked for in the frame before: the game takes it in this frame,
+                // after this has run (the test is first in a frame's order), so it is counted as made already, and
+                // the bearing turned to is one that does not move as the view comes round. Before 2026-12-08 the
+                // steering went by the view as it stood and by the point's bearing from the camera where it stood:
+                // each frame's turn was asked for on top of one not yet taken, at a bearing the camera's going round
+                // the monster was about to change, and a turn of nearly half a circle could settle into swinging
+                // from 150 degrees one side of the point to 150 the other, frame after frame, for good (the gamepad
+                // scenario failed 2 runs in 9 there; view-turn shows it, and "steer=late" brings that steering back
+                // to watch it fail).
+                float held = SteersLate ? 0f : _mouse.delta.ReadValue().x * Flow.LocalInput.MouseSensitivity;
+                float yaw = SteersLate ? BearingBehindTheMonster(_lookTarget.Value, fromCamera) : BearingForTheCrosshair(_lookTarget.Value, fromCamera);
+                delta += new Vector2(Mathf.DeltaAngle(Flow.LocalInput.Yaw + held, yaw), vertical) * (0.45f / Flow.LocalInput.MouseSensitivity);
+                NoteSteer(fromCamera, yaw);
             }
 
             ReleaseFinishedPull();
@@ -420,6 +433,13 @@ namespace SkylineSquabble.AutoTest
         static readonly bool SteersByCamera = Arg("--steer") == "camera";
 
         /// <summary>
+        /// "steer=late". The steering as it was before 2026-12-08: by the view as it stands, without the turn the
+        /// mouse still holds for the game to take, to the point's bearing from the camera where it stands. To watch
+        /// view-turn fail.
+        /// </summary>
+        static readonly bool SteersLate = Arg("--steer") == "late";
+
+        /// <summary>
         /// The bearing the view is turned to for a point. The camera's own, as the crosshair is the camera's; but a
         /// point close behind the monster lies between it and the camera, which then has the point ahead of it
         /// already and would never turn: there the bearing from the monster is taken, until the view has come round
@@ -446,6 +466,37 @@ namespace SkylineSquabble.AutoTest
             return Mathf.Abs(Mathf.DeltaAngle(fromCamera, fromMonster)) > 90f ? fromMonster : fromCamera;
         }
 
+        /// <summary>
+        /// The bearing the view has when the crosshair lies on a point, in the game's back view: the point's bearing
+        /// from the monster, less the angle the camera's place to one side of the monster puts between the two
+        /// (carrying a building or holding the water gun, the camera stands some metres to one side). The camera
+        /// goes round the monster with the view, so the point's bearing from the camera changes with every turn;
+        /// this one does not, and a turn steered by it comes straight to the point. In any other view, with no
+        /// monster, a point closer than a metre, or "steer=camera", the bearing is taken as before
+        /// (<see cref="BearingBehindTheMonster"/>).
+        /// </summary>
+        float BearingForTheCrosshair(Vector2 point, float fromCamera)
+        {
+            MonsterView[] monsters = View.Monsters;
+            int mine = View.LocalSlot;
+            if (SteersByCamera || View.CameraRig.CurrentShot != GameCamera.Shot.ThirdPerson || monsters == null || mine < 0 || mine >= monsters.Length || monsters[mine] == null)
+            {
+                return BearingBehindTheMonster(point, fromCamera);
+            }
+
+            Vector3 stands = monsters[mine].transform.position;
+            Vector2 away = point - new Vector2(stands.x, stands.z);
+            float distance = away.magnitude;
+            if (distance < 1f)
+            {
+                return BearingBehindTheMonster(point, fromCamera);
+            }
+
+            Vector3 right = Quaternion.Euler(0f, Flow.LocalInput.Yaw, 0f) * Vector3.right;
+            float aside = Vector3.Dot(View.MainCamera.transform.position - stands, right);
+            return (Mathf.Atan2(away.x, away.y) - Mathf.Asin(Mathf.Clamp(aside / distance, -1f, 1f))) * Mathf.Rad2Deg;
+        }
+
         /// <summary>How close to a point the view counts as turned to it, in degrees.</summary>
         const float ViewTurnedDegrees = 3f;
 
@@ -470,6 +521,8 @@ namespace SkylineSquabble.AutoTest
             int ignored = 0;
             int unfocused = 0;
             int settled = 0;
+            _steerNoted = 0;
+            _steerNoting = true;
             while (Time.realtimeSinceStartup - started < ViewTurnLimitSeconds && (settled < 5 || Time.realtimeSinceStartup - started < atLeast))
             {
                 yield return null;
@@ -484,12 +537,15 @@ namespace SkylineSquabble.AutoTest
             }
 
             float took = Time.realtimeSinceStartup - started;
+            _steerNoting = false;
+            _viewTurned = settled >= 5;
             if (settled < 5 || took > atLeast + 0.3f)
             {
                 Log("the view " + (settled >= 5 ? "took " + took.ToString("F2") + " s to turn" : "had not turned after " + took.ToString("F2") + " s") + ", from " + before.ToString("F0") + " to "
                     + wanted.ToString("F0") + " (it is at " + Flow.LocalInput.Yaw.ToString("F0") + "): " + frames + " frames, on " + stood + " of them it stood still short of the point, on " + ignored
                     + " the game was ignoring the mouse, on " + unfocused + " the window was without the focus; the cursor is " + Cursor.lockState + ", "
                     + InputSystem.devices.Count + " input devices");
+                LogSteerNotes();
             }
         }
 

@@ -56,6 +56,9 @@ namespace SkylineSquabble.Presentation
         /// <summary>The Ferris wheel when it is off its stand (story 078).</summary>
         public FerrisWheelView Wheel;
 
+        /// <summary>The news helicopter and the towers' big screens (story 132).</summary>
+        public NewsHelicopterView News;
+
         /// <summary>The rising sea, the world border (story 084).</summary>
         public SeaView Sea;
 

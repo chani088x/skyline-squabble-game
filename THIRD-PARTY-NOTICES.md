@@ -25,6 +25,16 @@ Juhani Junkala의 "5 Chiptunes (Action)" (Retro Game Music Pack). 작곡가가 C
 
 카운트다운 신호음과 승리·패배·무승부 징글, 비·물 소리, 건물을 뽑는 소리(떨리는 소리와 뽑혀 나오는 소리)는 게임이 직접 합성한다.
 
+## 3D 모델
+
+"Low Poly Helicopter", antonmoek. 라이선스는 Sketchfab 페이지 표기로 CC Attribution(Creative Commons Attribution 4.0 International, https://creativecommons.org/licenses/by/4.0/)이며, 출처를 표기하면 상업적 이용과 변경이 가능하다. 출처 안내문은 `Assets/ThirdParty/Antonmoek/LowPolyHelicopter/ATTRIBUTION.txt`에 있다.
+
+| 파일 | 쓰는 곳 | 받은 곳 | 받은 날 |
+|---|---|---|---|
+| Helicopter.fbx (162,624바이트), Palette.png (30,459바이트) | 판 위를 도는 뉴스 헬기 | https://sketchfab.com/3d-models/low-poly-helicopter-5bbed2de9baa4a13a7faa72653b78b64 | 2026-12-09 |
+
+바꾼 점: 원본 파일은 그대로 두고, 게임을 만들 때 코가 앞을 보게 돌리고 크기를 맞추고, 팔레트 그림의 색을 정점 색으로 옮기고, 몸을 한 메시로 합치고, 날개 둘을 제 가운데를 축으로 도는 메시로 따로 뽑아, 게임의 툰 셰이더와 윤곽선으로 그린다. 코 아래 카메라 뭉치는 이 게임이 만든 것이다.
+
 ## 엔진과 패키지
 
 - Unity 6000.3 (Unity Technologies) — Unity 라이선스.

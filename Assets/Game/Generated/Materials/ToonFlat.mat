@@ -31,7 +31,13 @@ Material:
     m_Ints: []
     m_Floats:
     - _Flash: 0
+    - _FurContrast: 0.2
+    - _FurDensity: 7
+    - _Gloss: 0.6
+    - _GroundShade: 0.14
+    - _GroundShadeHeight: 9
     - _OutlineWidth: 0
+    - _Rim: 0.28
     - _SignBacklight: 0
     - _UseBaseMap: 0
     m_Colors:

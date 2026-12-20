@@ -177,6 +177,9 @@ namespace SkylineSquabble.AutoTest
                 Check(IsShown("CreditsCard") && UiText("Credits_Game") == Strings.Title && UiText("Credits_Version") == version, "the credits open with the game's name and version");
                 Check(UiText("Credits_Value0") == Application.companyName && UiText("Credits_Value1") == Strings.CreditsSoundValue && UiText("Credits_Value2") == Strings.CreditsMusicValue,
                     "they name who made the game, the sounds and the music: " + UiText("Credits_Value0"));
+                Check(UiText("Credits_Value5") == Strings.CreditsModelValue, "and the helicopter model's name, its author and its licence (story 132): " + UiText("Credits_Value5"));
+                Check(CreditsRect("Credits_Value5").yMin >= CreditsRect("Credits_Notice").yMax,
+                    "the last row stays above the line about the notices file: " + CreditsRect("Credits_Value5").yMin.ToString("F0") + " over " + CreditsRect("Credits_Notice").yMax.ToString("F0"));
                 CheckUiFitsScreen("credits at " + width + "x" + height);
                 yield return Screenshot("0" + (height == 720 ? 1 : 2) + "-credits-" + width + "x" + height);
                 if (height == 720)
@@ -207,6 +210,14 @@ namespace SkylineSquabble.AutoTest
             yield return WaitSeconds(0.2f);
             CheckUiFitsScreen("English settings with the credits button");
             yield return ClickButton("Btn_CloseSettings");
+        }
+
+        /// <summary>Where a line of the credits is on the screen.</summary>
+        static Rect CreditsRect(string name)
+        {
+            var corners = new Vector3[4];
+            GameObject.Find(name).GetComponent<RectTransform>().GetWorldCorners(corners);
+            return Rect.MinMaxRect(corners[0].x, corners[0].y, corners[2].x, corners[2].y);
         }
 
         /// <summary>The credits are opened from the settings window (story 037).</summary>

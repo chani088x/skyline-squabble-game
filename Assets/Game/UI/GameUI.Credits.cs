@@ -8,8 +8,6 @@ namespace SkylineSquabble.UI
     /// <summary>The credits screen and the version number on the menu (story 030).</summary>
     public sealed partial class GameUI
     {
-        const float CreditsRowSpacing = 62f;
-
         GameObject _credits;
         bool _creditsFromSettings;
 
@@ -28,24 +26,18 @@ namespace SkylineSquabble.UI
             CreateText(card, string.Format(Strings.VersionFormat, Application.version), 28, StickerMuted, Center, new Vector2(0f, 166f), new Vector2(400f, 44f), false).name = "Credits_Version";
             CreateBlock(card, "Rule", Center, new Vector2(0f, 130f), new Vector2(980f, 3f), StickerTint);
 
-            (string Label, string Value)[] rows =
-            {
-                (Strings.CreditsMadeBy, Application.companyName),
-                (Strings.CreditsSound, Strings.CreditsSoundValue),
-                (Strings.CreditsMusic, Strings.CreditsMusicValue),
-                (Strings.CreditsEngine, Strings.CreditsEngineValue),
-                (Strings.CreditsFont, Strings.CreditsFontValue)
-            };
+            // The list and its rows' places are CreditsList's (story 132 added the helicopter model's row).
+            (string Label, string Value)[] rows = CreditsList.Rows(Application.companyName);
             for (int i = 0; i < rows.Length; i++)
             {
-                float y = 82f - (i * CreditsRowSpacing);
-                CreateText(card, rows[i].Label, 30, StickerMuted, Center, new Vector2(-330f, y), new Vector2(300f, 48f), false, TextAnchor.MiddleLeft);
-                Text value = CreateText(card, rows[i].Value, 30, StickerInk, Center, new Vector2(150f, y), new Vector2(620f, 48f), false, TextAnchor.MiddleLeft);
+                float y = CreditsList.RowY(i);
+                CreateText(card, rows[i].Label, 30, StickerMuted, Center, new Vector2(-330f, y), new Vector2(300f, CreditsList.RowHigh), false, TextAnchor.MiddleLeft);
+                Text value = CreateText(card, rows[i].Value, 30, StickerInk, Center, new Vector2(150f, y), new Vector2(620f, CreditsList.RowHigh), false, TextAnchor.MiddleLeft);
                 value.name = "Credits_Value" + i;
                 FitToBox(value, 22);
             }
 
-            Text notice = CreateText(card, Strings.CreditsNotice, 24, StickerMuted, Center, new Vector2(0f, -232f), new Vector2(1000f, 40f), false);
+            Text notice = CreateText(card, Strings.CreditsNotice, 24, StickerMuted, Center, new Vector2(0f, CreditsList.NoticeY), new Vector2(1000f, CreditsList.NoticeHigh), false);
             notice.name = "Credits_Notice";
             FitToBox(notice, 18);
             CreateBackArrow(_credits, "Btn_CloseCredits", CloseCredits);

@@ -19,6 +19,10 @@
 - Windows 10/11 (64비트): 키보드·마우스, 게임패드
 - Android (arm64): 화면 컨트롤러
 
+## 내려받아 실행하기
+
+[릴리스](https://github.com/chani088x/skyline-squabble-game/releases)에서 Windows용 zip을 받아 압축을 풀고 `SkylineSquabble3P.exe`를 실행한다. 서명되지 않은 실행 파일이라 Windows가 경고를 띄울 수 있다.
+
 ## 조작
 
 | | 키보드·마우스 | 게임패드 |

@@ -1,0 +1,16 @@
+"Low Poly Helicopter" by antonmoek
+https://sketchfab.com/3d-models/low-poly-helicopter-5bbed2de9baa4a13a7faa72653b78b64
+
+Licence, as the page shows it: CC Attribution
+(Creative Commons Attribution 4.0 International, https://creativecommons.org/licenses/by/4.0/)
+
+Files in this folder, as downloaded and unchanged:
+  Helicopter.fbx  162,624 bytes  sha256 9c23de6d6ad2c73e2dcd5a5c6a69408ac888a2dc9795134eadc57f18a540fd86
+  Palette.png      30,459 bytes  sha256 5321d2e3c2f8fe239661ab424c5e7c729538e27ad3c548d5362467384f166219
+
+Received 2026-12-09 (low-poly-helicopter.zip, the page's own download).
+
+Changes made for Skyline Squabble (by the game's build, Assets/Game/Editor/NewsHelicopterModel.cs; the files
+above are not edited): turned so the nose points forward, scaled, the colours of Palette.png moved onto the
+vertices, the body's parts joined into one mesh, each rotor cut out as its own mesh about its own middle, drawn
+with the game's toon shader and outline. A camera pod made for the game hangs under the nose.

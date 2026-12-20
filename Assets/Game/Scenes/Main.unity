@@ -119,7 +119,7 @@ NavMeshSettings:
     debug:
       m_Flags: 0
   m_NavMeshData: {fileID: 0}
---- !u!1 &178490257
+--- !u!1 &40323438
 GameObject:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -127,234 +127,37 @@ GameObject:
   m_PrefabAsset: {fileID: 0}
   serializedVersion: 6
   m_Component:
-  - component: {fileID: 178490260}
-  - component: {fileID: 178490259}
-  - component: {fileID: 178490258}
-  m_Layer: 29
-  m_Name: PreviewPodium
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 0
---- !u!23 &178490258
-MeshRenderer:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 178490257}
-  m_Enabled: 1
-  m_CastShadows: 1
-  m_ReceiveShadows: 1
-  m_DynamicOccludee: 1
-  m_StaticShadowCaster: 0
-  m_MotionVectors: 1
-  m_LightProbeUsage: 1
-  m_ReflectionProbeUsage: 1
-  m_RayTracingMode: 2
-  m_RayTraceProcedural: 0
-  m_RayTracingAccelStructBuildFlagsOverride: 0
-  m_RayTracingAccelStructBuildFlags: 1
-  m_SmallMeshCulling: 1
-  m_ForceMeshLod: -1
-  m_MeshLodSelectionBias: 0
-  m_RenderingLayerMask: 1
-  m_RendererPriority: 0
-  m_Materials:
-  - {fileID: 2100000, guid: 50a7d681ffc19f845b0c8189e3467fc1, type: 2}
-  m_StaticBatchInfo:
-    firstSubMesh: 0
-    subMeshCount: 0
-  m_StaticBatchRoot: {fileID: 0}
-  m_ProbeAnchor: {fileID: 0}
-  m_LightProbeVolumeOverride: {fileID: 0}
-  m_ScaleInLightmap: 1
-  m_ReceiveGI: 1
-  m_PreserveUVs: 0
-  m_IgnoreNormalsForChartDetection: 0
-  m_ImportantGI: 0
-  m_StitchLightmapSeams: 1
-  m_SelectedEditorRenderState: 3
-  m_MinimumChartSize: 4
-  m_AutoUVMaxDistance: 0.5
-  m_AutoUVMaxAngle: 89
-  m_LightmapParameters: {fileID: 0}
-  m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
-  m_SortingOrder: 0
-  m_MaskInteraction: 0
-  m_AdditionalVertexStreams: {fileID: 0}
---- !u!33 &178490259
-MeshFilter:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 178490257}
-  m_Mesh: {fileID: 4300000, guid: 49c2eb501ae9c35459339bedfb645434, type: 2}
---- !u!4 &178490260
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 178490257}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &228055711
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 228055719}
-  - component: {fileID: 228055717}
-  - component: {fileID: 228055718}
-  - component: {fileID: 228055712}
-  - component: {fileID: 228055716}
-  - component: {fileID: 228055713}
-  - component: {fileID: 228055714}
-  - component: {fileID: 228055715}
+  - component: {fileID: 40323440}
+  - component: {fileID: 40323439}
   m_Layer: 0
-  m_Name: GameSystems
+  m_Name: GameUI
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!114 &228055712
+--- !u!114 &40323439
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 228055711}
+  m_GameObject: {fileID: 40323438}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 69e084c07232732418e46ca26e61c798, type: 3}
+  m_Script: {fileID: 11500000, guid: dadc724a0a458e74ebb4a1690def8838, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: SkylineSquabble::SkylineSquabble.App.GameFlow
-  Config: {fileID: 11400000, guid: 689bc79151ef8e144af3c06dbe526b55, type: 2}
-  View: {fileID: 666386672}
-  LocalInput: {fileID: 228055718}
-  Launcher: {fileID: 228055717}
-  Matchmaker: {fileID: 228055716}
-  Audio: {fileID: 1952206310}
-  Graphics: {fileID: 228055715}
-  Defence: {fileID: 445852848}
-  TrainingScene: 0
+  m_EditorClassIdentifier: SkylineSquabble::SkylineSquabble.UI.GameUI
   Training: {fileID: 0}
-  Tutorial: {fileID: 228055714}
-  Cutscene: {fileID: 1781533429}
-  Maps: {fileID: 228055713}
---- !u!114 &228055713
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 228055711}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: d8b523c3e78e3f8408e1ad34d108c1a7, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: SkylineSquabble::SkylineSquabble.Presentation.MapLoader
-  Config: {fileID: 11400000, guid: 689bc79151ef8e144af3c06dbe526b55, type: 2}
-  View: {fileID: 666386672}
---- !u!114 &228055714
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 228055711}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: d0bcc85dce5fc48489c5f9b4ba6f9fb8, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: SkylineSquabble::SkylineSquabble.App.TutorialDirector
-  Flow: {fileID: 228055712}
-  View: {fileID: 666386672}
-  EndingSeconds: 1.6
---- !u!114 &228055715
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 228055711}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: c58728d7cd006df43ac3f319b3d8b0b9, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: SkylineSquabble::SkylineSquabble.Presentation.GraphicsQuality
-  MainCamera: {fileID: 1942623737}
-  PostVolume: {fileID: 898303223}
-  Environment: {fileID: 988314459}
-  Particles: {fileID: 593690326}
---- !u!114 &228055716
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 228055711}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 8486cd650ad754e45a2bd0801ff0dafb, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: SkylineSquabble::SkylineSquabble.Networking.OnlineMatchmaker
---- !u!114 &228055717
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 228055711}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: b0a3481710d5d1545ba714d494650624, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: SkylineSquabble::SkylineSquabble.Networking.SessionLauncher
-  Network: {fileID: 0}
-  Transport: {fileID: 0}
-  SessionPrefab: {fileID: 4427528516618190839, guid: 7e0c07e4a4403434cbc947a343840fbe, type: 3}
---- !u!114 &228055718
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 228055711}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 7c619e558d987d441b4079f2648f7e67, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: SkylineSquabble::SkylineSquabble.Input.LocalPlayerInput
-  MouseSensitivity: 0.14
-  StickDegreesPerSecond: 170
-  TurnShownSeconds: 0.2
-  Assist: {fileID: 11400000, guid: 72077bc03bfe1af429e5caea51240a20, type: 2}
-  PadZoomStepsPerSecond: 5
-  TouchDegreesPerScreenHeight: 150
-  TankAimColumnHeight: 10
---- !u!4 &228055719
+  Flow: {fileID: 1425060074}
+  Audio: {fileID: 986446501}
+--- !u!4 &40323440
 Transform:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 228055711}
+  m_GameObject: {fileID: 40323438}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
@@ -363,64 +166,7 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &363805675
-GameObject:
-  m_ObjectHideFlags: 3
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 363805676}
-  - component: {fileID: 363805678}
-  - component: {fileID: 363805677}
-  m_Layer: 0
-  m_Name: cm
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &363805676
-Transform:
-  m_ObjectHideFlags: 3
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 363805675}
-  serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 480, y: -72.2298, z: 434}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 449132816}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &363805677
-MonoBehaviour:
-  m_ObjectHideFlags: 3
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 363805675}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 1e8b78ac948f05a46a6d8339a503172b, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Cinemachine::Cinemachine.CinemachineHardLookAt
---- !u!114 &363805678
-MonoBehaviour:
-  m_ObjectHideFlags: 3
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 363805675}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ac0b09e7857660247b1477e93731de29, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Cinemachine::Cinemachine.CinemachinePipeline
---- !u!1 &412293289
+--- !u!1 &104890542
 GameObject:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -428,103 +174,62 @@ GameObject:
   m_PrefabAsset: {fileID: 0}
   serializedVersion: 6
   m_Component:
-  - component: {fileID: 412293290}
-  - component: {fileID: 412293291}
+  - component: {fileID: 104890544}
+  - component: {fileID: 104890543}
   m_Layer: 0
-  m_Name: ShotA_Lookout_Rig
+  m_Name: GroundItems
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!4 &412293290
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 412293289}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children:
-  - {fileID: 449132816}
-  m_Father: {fileID: 1781533432}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!95 &412293291
-Animator:
-  serializedVersion: 7
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 412293289}
-  m_Enabled: 1
-  m_Avatar: {fileID: 0}
-  m_Controller: {fileID: 0}
-  m_CullingMode: 0
-  m_UpdateMode: 0
-  m_ApplyRootMotion: 0
-  m_LinearVelocityBlending: 0
-  m_StabilizeFeet: 0
-  m_AnimatePhysics: 0
-  m_WarningMessage: 
-  m_HasTransformHierarchy: 1
-  m_AllowConstantClipSamplingOptimization: 1
-  m_KeepAnimatorStateOnDisable: 0
-  m_WriteDefaultValuesOnDisable: 0
---- !u!1 &445852847
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 445852849}
-  - component: {fileID: 445852848}
-  m_Layer: 0
-  m_Name: DefenceForce
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!114 &445852848
+--- !u!114 &104890543
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 445852847}
+  m_GameObject: {fileID: 104890542}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: b8536df59a154d1429deda60f341c854, type: 3}
+  m_Script: {fileID: 11500000, guid: 9d7176e0136377844919814b09b0871e, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: SkylineSquabble::SkylineSquabble.App.DefenceForce
-  Flow: {fileID: 228055712}
-  Game: {fileID: 11400000, guid: 689bc79151ef8e144af3c06dbe526b55, type: 2}
-  Config: {fileID: 11400000, guid: 376b97e79a67ce94e9352b18ca3878ca, type: 2}
-  TankPrefabs:
-  - {fileID: 4527266681487431467, guid: 258d61fb759b3f54fba90ff71831de23, type: 3}
-  - {fileID: 5311420690098841596, guid: d23f4b573fa10d94f9ae72b8879a49f7, type: 3}
-  - {fileID: 8418652249337537378, guid: d02a1ca67d95f734d9bbee7c7ba53864, type: 3}
-  VariantPattern: 000000000000000001000000000000000200000001000000
-  Particles: {fileID: 593690326}
-  Audio: {fileID: 1952206310}
-  ShellPrefab: {fileID: 7011885435813648068, guid: f03517dfe849c9543856213db457ea07, type: 3}
-  MarkerPrefab: {fileID: 2861339502810360527, guid: 26ed21a7894fc1146afeb3e09b4a9246, type: 3}
-  RubblePrefab: {fileID: 6355865002523583952, guid: 64338a8534168fb4cab33437037d069c, type: 3}
-  LineMaterial: {fileID: 2100000, guid: 703be6000b46f3a4799c438e7811058e, type: 2}
---- !u!4 &445852849
+  m_EditorClassIdentifier: SkylineSquabble::SkylineSquabble.Presentation.GroundItemsView
+  SnackPrefabs:
+  - {fileID: 8888092982676575886, guid: d78b8196dd4a4ab4aa7f9d22e9f1c0ee, type: 3}
+  - {fileID: 7386070197749741792, guid: eab16ab8540d9de45af708090e3d6089, type: 3}
+  - {fileID: 2291013153491029269, guid: 80dcb4f0d172adb4b913686fdd7d9806, type: 3}
+  HammerPrefab: {fileID: 348048141972109631, guid: 79d33e681e0261d4e92a9d4cc08db662, type: 3}
+  WaterGunPrefab: {fileID: 4044893424579571685, guid: 49538129b45a58449964c96ffcf2d91d, type: 3}
+  TicketPrefab: {fileID: 3123175173512499784, guid: f4865423d06bcfe4f8f128e3fbb3af1b, type: 3}
+  RingPrefab: {fileID: 2861339502810360527, guid: 26ed21a7894fc1146afeb3e09b4a9246, type: 3}
+  BubblePrefab: {fileID: 3876128879122389999, guid: 19ea99a9e78653d4186fb3c39607271f, type: 3}
+  View: {fileID: 654331434}
+  Audio: {fileID: 986446501}
+  Particles: {fileID: 1817658085}
+  KindScales:
+  - 1
+  - 1.3
+  - 1.7
+  - 1.5
+  - 1.8
+  - 2.2
+  FloatHeight: 1.6
+  BobHeight: 0.35
+  RiseSeconds: 0.6
+  TurnDegreesPerSecond: 90
+  RingRadius: 2.6
+  BubblePadding: 1.1
+  BubbleClearance: 0.3
+  PopSeconds: 0.15
+  PopGrowth: 1.4
+--- !u!4 &104890544
 Transform:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 445852847}
+  m_GameObject: {fileID: 104890542}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
@@ -533,7 +238,7 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &449132814
+--- !u!1 &162985039
 GameObject:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -541,8 +246,8 @@ GameObject:
   m_PrefabAsset: {fileID: 0}
   serializedVersion: 6
   m_Component:
-  - component: {fileID: 449132816}
-  - component: {fileID: 449132815}
+  - component: {fileID: 162985041}
+  - component: {fileID: 162985040}
   m_Layer: 0
   m_Name: ShotA_Lookout
   m_TagString: Untagged
@@ -550,13 +255,13 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!114 &449132815
+--- !u!114 &162985040
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 449132814}
+  m_GameObject: {fileID: 162985039}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 45e653bab7fb20e499bda25e1b646fea, type: 3}
@@ -568,7 +273,7 @@ MonoBehaviour:
   m_StreamingVersion: 20170927
   m_Priority: 10
   m_StandbyUpdate: 2
-  m_LookAt: {fileID: 681216349}
+  m_LookAt: {fileID: 1065366232}
   m_Follow: {fileID: 0}
   m_Lens:
     FieldOfView: 46
@@ -588,24 +293,24 @@ MonoBehaviour:
       m_PersistentCalls:
         m_Calls: []
   m_LegacyBlendHint: 0
-  m_ComponentOwner: {fileID: 363805676}
---- !u!4 &449132816
+  m_ComponentOwner: {fileID: 1961186996}
+--- !u!4 &162985041
 Transform:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 449132814}
+  m_GameObject: {fileID: 162985039}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: -480, y: 72.2298, z: -434}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
-  - {fileID: 363805676}
-  m_Father: {fileID: 412293290}
+  - {fileID: 1961186996}
+  m_Father: {fileID: 844741464}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &465647058
+--- !u!1 &226528746
 GameObject:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -613,125 +318,48 @@ GameObject:
   m_PrefabAsset: {fileID: 0}
   serializedVersion: 6
   m_Component:
-  - component: {fileID: 465647059}
-  - component: {fileID: 465647061}
-  - component: {fileID: 465647060}
+  - component: {fileID: 226528748}
+  - component: {fileID: 226528747}
   m_Layer: 0
-  m_Name: Sky
+  m_Name: DefenceForce
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!4 &465647059
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 465647058}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!23 &465647060
-MeshRenderer:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 465647058}
-  m_Enabled: 1
-  m_CastShadows: 0
-  m_ReceiveShadows: 0
-  m_DynamicOccludee: 1
-  m_StaticShadowCaster: 0
-  m_MotionVectors: 1
-  m_LightProbeUsage: 1
-  m_ReflectionProbeUsage: 1
-  m_RayTracingMode: 2
-  m_RayTraceProcedural: 0
-  m_RayTracingAccelStructBuildFlagsOverride: 0
-  m_RayTracingAccelStructBuildFlags: 1
-  m_SmallMeshCulling: 1
-  m_ForceMeshLod: -1
-  m_MeshLodSelectionBias: 0
-  m_RenderingLayerMask: 1
-  m_RendererPriority: 0
-  m_Materials:
-  - {fileID: 2100000, guid: bd694b2bcd3c6b744a8396c550e39398, type: 2}
-  m_StaticBatchInfo:
-    firstSubMesh: 0
-    subMeshCount: 0
-  m_StaticBatchRoot: {fileID: 0}
-  m_ProbeAnchor: {fileID: 0}
-  m_LightProbeVolumeOverride: {fileID: 0}
-  m_ScaleInLightmap: 1
-  m_ReceiveGI: 1
-  m_PreserveUVs: 0
-  m_IgnoreNormalsForChartDetection: 0
-  m_ImportantGI: 0
-  m_StitchLightmapSeams: 1
-  m_SelectedEditorRenderState: 3
-  m_MinimumChartSize: 4
-  m_AutoUVMaxDistance: 0.5
-  m_AutoUVMaxAngle: 89
-  m_LightmapParameters: {fileID: 0}
-  m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
-  m_SortingOrder: 0
-  m_MaskInteraction: 0
-  m_AdditionalVertexStreams: {fileID: 0}
---- !u!33 &465647061
-MeshFilter:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 465647058}
-  m_Mesh: {fileID: 0}
---- !u!1 &593690325
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 593690327}
-  - component: {fileID: 593690326}
-  m_Layer: 0
-  m_Name: Particles
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!114 &593690326
+--- !u!114 &226528747
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 593690325}
+  m_GameObject: {fileID: 226528746}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 1ea07da353bc8c146aa72f00173fdb3f, type: 3}
+  m_Script: {fileID: 11500000, guid: b8536df59a154d1429deda60f341c854, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: SkylineSquabble::SkylineSquabble.Presentation.ParticleFx
-  ParticleMaterial: {fileID: 2100000, guid: ec2692dd3373d084a9d2ad8a779b8ab6, type: 2}
---- !u!4 &593690327
+  m_EditorClassIdentifier: SkylineSquabble::SkylineSquabble.App.DefenceForce
+  Flow: {fileID: 1425060074}
+  Game: {fileID: 11400000, guid: 689bc79151ef8e144af3c06dbe526b55, type: 2}
+  Config: {fileID: 11400000, guid: 376b97e79a67ce94e9352b18ca3878ca, type: 2}
+  TankPrefabs:
+  - {fileID: 4527266681487431467, guid: 258d61fb759b3f54fba90ff71831de23, type: 3}
+  - {fileID: 5311420690098841596, guid: d23f4b573fa10d94f9ae72b8879a49f7, type: 3}
+  - {fileID: 8418652249337537378, guid: d02a1ca67d95f734d9bbee7c7ba53864, type: 3}
+  VariantPattern: 000000000000000001000000000000000200000001000000
+  Particles: {fileID: 1817658085}
+  Audio: {fileID: 986446501}
+  ShellPrefab: {fileID: 7011885435813648068, guid: f03517dfe849c9543856213db457ea07, type: 3}
+  MarkerPrefab: {fileID: 2861339502810360527, guid: 26ed21a7894fc1146afeb3e09b4a9246, type: 3}
+  RubblePrefab: {fileID: 6355865002523583952, guid: 64338a8534168fb4cab33437037d069c, type: 3}
+  LineMaterial: {fileID: 2100000, guid: 703be6000b46f3a4799c438e7811058e, type: 2}
+--- !u!4 &226528748
 Transform:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 593690325}
+  m_GameObject: {fileID: 226528746}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
@@ -740,7 +368,7 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &652258858
+--- !u!1 &291599757
 GameObject:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -748,8 +376,57 @@ GameObject:
   m_PrefabAsset: {fileID: 0}
   serializedVersion: 6
   m_Component:
-  - component: {fileID: 652258860}
-  - component: {fileID: 652258859}
+  - component: {fileID: 291599759}
+  - component: {fileID: 291599758}
+  m_Layer: 0
+  m_Name: FerrisWheelView
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &291599758
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 291599757}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6f26295551698d94d9e2f4e8239446b5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: SkylineSquabble::SkylineSquabble.Presentation.FerrisWheelView
+  View: {fileID: 654331434}
+  Audio: {fileID: 986446501}
+  Particles: {fileID: 1817658085}
+  RollingAxleHeight: 20.4
+  RollRadius: 18
+--- !u!4 &291599759
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 291599757}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &369861820
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 369861822}
+  - component: {fileID: 369861821}
   m_Layer: 0
   m_Name: ShotC_Duel
   m_TagString: Untagged
@@ -757,13 +434,13 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!114 &652258859
+--- !u!114 &369861821
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 652258858}
+  m_GameObject: {fileID: 369861820}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 45e653bab7fb20e499bda25e1b646fea, type: 3}
@@ -775,7 +452,7 @@ MonoBehaviour:
   m_StreamingVersion: 20170927
   m_Priority: 10
   m_StandbyUpdate: 2
-  m_LookAt: {fileID: 1290627818}
+  m_LookAt: {fileID: 2046288319}
   m_Follow: {fileID: 0}
   m_Lens:
     FieldOfView: 62
@@ -795,24 +472,24 @@ MonoBehaviour:
       m_PersistentCalls:
         m_Calls: []
   m_LegacyBlendHint: 0
-  m_ComponentOwner: {fileID: 1442332400}
---- !u!4 &652258860
+  m_ComponentOwner: {fileID: 1993594355}
+--- !u!4 &369861822
 Transform:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 652258858}
+  m_GameObject: {fileID: 369861820}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: -15, y: 4.5, z: -21.5}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
-  - {fileID: 1442332400}
-  m_Father: {fileID: 2138304848}
+  - {fileID: 1993594355}
+  m_Father: {fileID: 1634053618}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &666386671
+--- !u!1 &384597196
 GameObject:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -820,8 +497,88 @@ GameObject:
   m_PrefabAsset: {fileID: 0}
   serializedVersion: 6
   m_Component:
-  - component: {fileID: 666386673}
-  - component: {fileID: 666386672}
+  - component: {fileID: 384597197}
+  m_Layer: 0
+  m_Name: Look_Plaza
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &384597197
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 384597196}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 9, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 672719225}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &579635623
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 579635625}
+  - component: {fileID: 579635624}
+  m_Layer: 0
+  m_Name: Sea
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &579635624
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 579635623}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b042930b45084a14f85fd53c7ebe1b06, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: SkylineSquabble::SkylineSquabble.Presentation.SeaView
+  View: {fileID: 654331434}
+  WaveMaterial: {fileID: 2100000, guid: 7c07976c962f7884abd4c4a1d2b19c89, type: 2}
+  WaterMaterial: {fileID: 2100000, guid: 703be6000b46f3a4799c438e7811058e, type: 2}
+  Particles: {fileID: 1817658085}
+  Audio: {fileID: 986446501}
+--- !u!4 &579635625
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 579635623}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &654331433
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 654331435}
+  - component: {fileID: 654331434}
   m_Layer: 0
   m_Name: GameView
   m_TagString: Untagged
@@ -829,34 +586,35 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!114 &666386672
+--- !u!114 &654331434
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 666386671}
+  m_GameObject: {fileID: 654331433}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 0edcb350224fe1e4cb2e392f2d276859, type: 3}
   m_Name: 
   m_EditorClassIdentifier: SkylineSquabble::SkylineSquabble.Presentation.GameView
   Config: {fileID: 11400000, guid: 689bc79151ef8e144af3c06dbe526b55, type: 2}
-  MainCamera: {fileID: 1942623735}
-  CameraRig: {fileID: 1942623734}
+  MainCamera: {fileID: 1089329714}
+  CameraRig: {fileID: 1089329713}
   City: {fileID: 0}
   ToonFlat: {fileID: 2100000, guid: 6a8c98f8f2d91e54fbf0d96d17f3cf70, type: 2}
-  Preview: {fileID: 958254723}
-  Environment: {fileID: 988314459}
-  LocalInput: {fileID: 228055718}
+  Preview: {fileID: 1752684470}
+  Environment: {fileID: 1628567693}
+  LocalInput: {fileID: 1425060080}
   Monsters:
-  - {fileID: 1633622653}
-  - {fileID: 1860733249}
+  - {fileID: 854047129}
+  - {fileID: 1124763004}
   RingPrefab: {fileID: 2861339502810360527, guid: 26ed21a7894fc1146afeb3e09b4a9246, type: 3}
-  GroundItems: {fileID: 1898129424}
-  HeldWeapons: {fileID: 1112752633}
-  Wheel: {fileID: 1425411559}
-  Sea: {fileID: 1616302960}
+  GroundItems: {fileID: 104890543}
+  HeldWeapons: {fileID: 1078458545}
+  Wheel: {fileID: 291599758}
+  News: {fileID: 1947910001}
+  Sea: {fileID: 579635624}
   DotPrefab: {fileID: 925904964100304748, guid: cc98e1ed31274f747901289204ff251a, type: 3}
   AimMaterial: {fileID: 2100000, guid: 0f6392338f3227345b4c55930e368321, type: 2}
   LocalThreatColor: {r: 1, g: 0.35, b: 0.3, a: 0.75}
@@ -870,13 +628,13 @@ MonoBehaviour:
   - {fileID: 5877631515673579717, guid: bf2172b90db032046af2391f09f014f6, type: 3}
   LightLandingSpeed: 8
   HeavyLandingSpeed: 34
---- !u!4 &666386673
+--- !u!4 &654331435
 Transform:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 666386671}
+  m_GameObject: {fileID: 654331433}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
@@ -885,7 +643,7 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &681216348
+--- !u!1 &672719221
 GameObject:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -893,70 +651,495 @@ GameObject:
   m_PrefabAsset: {fileID: 0}
   serializedVersion: 6
   m_Component:
-  - component: {fileID: 681216349}
+  - component: {fileID: 672719225}
+  - component: {fileID: 672719224}
+  - component: {fileID: 672719223}
+  - component: {fileID: 672719222}
   m_Layer: 0
-  m_Name: Look_City
+  m_Name: Cutscene
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!4 &681216349
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 681216348}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 30, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 1781533432}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &898303222
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 898303224}
-  - component: {fileID: 898303223}
-  m_Layer: 0
-  m_Name: PostVolume
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!114 &898303223
+--- !u!114 &672719222
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 898303222}
+  m_GameObject: {fileID: 672719221}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 172515602e62fb746b5d573b38a5fe58, type: 3}
+  m_Script: {fileID: 11500000, guid: 75669c0242b7f60418aa7a17fa1a805d, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Unity.RenderPipelines.Core.Runtime::UnityEngine.Rendering.Volume
-  m_IsGlobal: 1
-  priority: 0
-  blendDistance: 0
-  weight: 1
-  sharedProfile: {fileID: 11400000, guid: 0a5653b5d370cf440903c96d04369e12, type: 2}
---- !u!4 &898303224
+  m_EditorClassIdentifier: SkylineSquabble::SkylineSquabble.App.CutsceneDirector
+  Flow: {fileID: 1425060074}
+  Timeline: {fileID: 672719224}
+  Loop: {fileID: 1515030954}
+  Brain: {fileID: 1089329715}
+  Rig: {fileID: 1089329713}
+  Sky: {fileID: 1110075180}
+  Particles: {fileID: 1817658085}
+  Audio: {fileID: 986446501}
+  StageFirst: {x: -13, y: -1.5}
+  StageSecond: {x: 13, y: 1.5}
+--- !u!114 &672719223
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 672719221}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e52de21a22b6dd44c9cc19f810c65059, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.Timeline::UnityEngine.Timeline.SignalReceiver
+  m_Events:
+    m_Signals:
+    - {fileID: 11400000, guid: b178812f74dc67d4c872e3bab39213db, type: 2}
+    - {fileID: 11400000, guid: 2e7aa7ee2a632b941866c96ccc2b1760, type: 2}
+    - {fileID: 11400000, guid: 594892f6ac6e205468eb4b1eb8bd4b54, type: 2}
+    m_Events:
+    - m_PersistentCalls:
+        m_Calls:
+        - m_Target: {fileID: 672719222}
+          m_TargetAssemblyTypeName: SkylineSquabble.App.CutsceneDirector, SkylineSquabble
+          m_MethodName: ShowTitle
+          m_Mode: 0
+          m_Arguments:
+            m_ObjectArgument: {fileID: 0}
+            m_ObjectArgumentAssemblyTypeName: 
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 0
+          m_CallState: 2
+    - m_PersistentCalls:
+        m_Calls:
+        - m_Target: {fileID: 672719222}
+          m_TargetAssemblyTypeName: SkylineSquabble.App.CutsceneDirector, SkylineSquabble
+          m_MethodName: HideTitle
+          m_Mode: 0
+          m_Arguments:
+            m_ObjectArgument: {fileID: 0}
+            m_ObjectArgumentAssemblyTypeName: 
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 0
+          m_CallState: 2
+    - m_PersistentCalls:
+        m_Calls:
+        - m_Target: {fileID: 672719222}
+          m_TargetAssemblyTypeName: SkylineSquabble.App.CutsceneDirector, SkylineSquabble
+          m_MethodName: MonstersStomp
+          m_Mode: 0
+          m_Arguments:
+            m_ObjectArgument: {fileID: 0}
+            m_ObjectArgumentAssemblyTypeName: 
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 0
+          m_CallState: 2
+--- !u!320 &672719224
+PlayableDirector:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 672719221}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_PlayableAsset: {fileID: 11400000, guid: 448f86bb399a20044860e74eb5cf4769, type: 2}
+  m_InitialState: 0
+  m_WrapMode: 0
+  m_DirectorUpdateMode: 1
+  m_InitialTime: 0
+  m_SceneBindings:
+  - key: {fileID: -1615293651665305622, guid: 448f86bb399a20044860e74eb5cf4769, type: 2}
+    value: {fileID: 1089329715}
+  - key: {fileID: 4018893362269014464, guid: 448f86bb399a20044860e74eb5cf4769, type: 2}
+    value: {fileID: 844741465}
+  - key: {fileID: 8028747936425699057, guid: 448f86bb399a20044860e74eb5cf4769, type: 2}
+    value: {fileID: 1992979759}
+  - key: {fileID: -6228565148576809130, guid: 448f86bb399a20044860e74eb5cf4769, type: 2}
+    value: {fileID: 1634053619}
+  - key: {fileID: -8771925440009596883, guid: 448f86bb399a20044860e74eb5cf4769, type: 2}
+    value: {fileID: 854047128}
+  - key: {fileID: -4616691360216166456, guid: 448f86bb399a20044860e74eb5cf4769, type: 2}
+    value: {fileID: 1124763003}
+  - key: {fileID: -6927929010191146440, guid: 448f86bb399a20044860e74eb5cf4769, type: 2}
+    value: {fileID: 672719223}
+  m_ExposedReferences:
+    m_References:
+    - be0d26b4c9b426043a5a032f6357142f: {fileID: 675739347}
+    - cce8bcd030950c2478041c86fbb90b0b: {fileID: 162985040}
+    - 38f5bc2a2e11d914485d304c5f55cb6c: {fileID: 369861821}
+--- !u!4 &672719225
 Transform:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 898303222}
+  m_GameObject: {fileID: 672719221}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1515030955}
+  - {fileID: 1065366232}
+  - {fileID: 384597197}
+  - {fileID: 2046288319}
+  - {fileID: 844741464}
+  - {fileID: 1992979758}
+  - {fileID: 1634053618}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &675739346
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 675739348}
+  - component: {fileID: 675739347}
+  m_Layer: 0
+  m_Name: ShotB_Flyover
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &675739347
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 675739346}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 45e653bab7fb20e499bda25e1b646fea, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Cinemachine::Cinemachine.CinemachineVirtualCamera
+  m_ExcludedPropertiesInInspector:
+  - m_Script
+  m_LockStageInInspector: 
+  m_StreamingVersion: 20170927
+  m_Priority: 10
+  m_StandbyUpdate: 2
+  m_LookAt: {fileID: 384597197}
+  m_Follow: {fileID: 0}
+  m_Lens:
+    FieldOfView: 58
+    OrthographicSize: 10
+    NearClipPlane: 0.3
+    FarClipPlane: 2600
+    Dutch: 0
+    ModeOverride: 0
+    LensShift: {x: 0, y: 0}
+    GateFit: 2
+    FocusDistance: 10
+    m_SensorSize: {x: 1, y: 1}
+  m_Transitions:
+    m_BlendHint: 0
+    m_InheritPosition: 0
+    m_OnCameraLive:
+      m_PersistentCalls:
+        m_Calls: []
+  m_LegacyBlendHint: 0
+  m_ComponentOwner: {fileID: 683996554}
+--- !u!4 &675739348
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 675739346}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -170, y: 78, z: -240}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 683996554}
+  m_Father: {fileID: 1992979758}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &683996553
+GameObject:
+  m_ObjectHideFlags: 3
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 683996554}
+  - component: {fileID: 683996556}
+  - component: {fileID: 683996555}
+  m_Layer: 0
+  m_Name: cm
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &683996554
+Transform:
+  m_ObjectHideFlags: 3
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 683996553}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 170, y: -78, z: 240}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 675739348}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &683996555
+MonoBehaviour:
+  m_ObjectHideFlags: 3
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 683996553}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1e8b78ac948f05a46a6d8339a503172b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Cinemachine::Cinemachine.CinemachineHardLookAt
+--- !u!114 &683996556
+MonoBehaviour:
+  m_ObjectHideFlags: 3
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 683996553}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ac0b09e7857660247b1477e93731de29, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Cinemachine::Cinemachine.CinemachinePipeline
+--- !u!1 &844741463
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 844741464}
+  - component: {fileID: 844741465}
+  m_Layer: 0
+  m_Name: ShotA_Lookout_Rig
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &844741464
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 844741463}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 162985041}
+  m_Father: {fileID: 672719225}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!95 &844741465
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 844741463}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 0}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
+--- !u!1001 &854047127
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 2062507638083315207, guid: f99bf6f808406fc45bddf46e6cd9bc38, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -60
+      objectReference: {fileID: 0}
+    - target: {fileID: 2062507638083315207, guid: f99bf6f808406fc45bddf46e6cd9bc38, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2062507638083315207, guid: f99bf6f808406fc45bddf46e6cd9bc38, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -60
+      objectReference: {fileID: 0}
+    - target: {fileID: 2062507638083315207, guid: f99bf6f808406fc45bddf46e6cd9bc38, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2062507638083315207, guid: f99bf6f808406fc45bddf46e6cd9bc38, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2062507638083315207, guid: f99bf6f808406fc45bddf46e6cd9bc38, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2062507638083315207, guid: f99bf6f808406fc45bddf46e6cd9bc38, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2062507638083315207, guid: f99bf6f808406fc45bddf46e6cd9bc38, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2062507638083315207, guid: f99bf6f808406fc45bddf46e6cd9bc38, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2062507638083315207, guid: f99bf6f808406fc45bddf46e6cd9bc38, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4273835581404474877, guid: f99bf6f808406fc45bddf46e6cd9bc38, type: 3}
+      propertyPath: m_Name
+      value: Monster_Mungchi
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: f99bf6f808406fc45bddf46e6cd9bc38, type: 3}
+--- !u!95 &854047128 stripped
+Animator:
+  m_CorrespondingSourceObject: {fileID: 2903285182945553991, guid: f99bf6f808406fc45bddf46e6cd9bc38, type: 3}
+  m_PrefabInstance: {fileID: 854047127}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &854047129 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 3225629186418854599, guid: f99bf6f808406fc45bddf46e6cd9bc38, type: 3}
+  m_PrefabInstance: {fileID: 854047127}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bdf3d4bc30504f847a3513816ccf29ba, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: SkylineSquabble::SkylineSquabble.Presentation.MonsterView
+--- !u!1 &986446500
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 986446503}
+  - component: {fileID: 986446501}
+  - component: {fileID: 986446502}
+  m_Layer: 0
+  m_Name: Feedback
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &986446501
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 986446500}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6bc76b35e6d5b074dba0d2efcd71e177, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: SkylineSquabble::SkylineSquabble.Presentation.AudioDirector
+  Bank: {fileID: 11400000, guid: 5041fa3aca2e5fa4890afabf4ef32bc7, type: 2}
+--- !u!114 &986446502
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 986446500}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 386173001269f4843a3c0dfe3274545a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: SkylineSquabble::SkylineSquabble.Presentation.FeedbackDirector
+  View: {fileID: 654331434}
+  CameraRig: {fileID: 1089329713}
+  Audio: {fileID: 986446501}
+  Particles: {fileID: 1817658085}
+  DebrisPrefab: {fileID: 7511054892067660221, guid: a731917320b6c6a4e99dc34ab024a2fe, type: 3}
+  PuffPrefab: {fileID: 5897725600141713472, guid: a8ac588b16e98c74299efb221a926428, type: 3}
+  WavePrefab: {fileID: 2861339502810360527, guid: 26ed21a7894fc1146afeb3e09b4a9246, type: 3}
+  GrabRumblePitch: 1.12
+  GrabRumblePitchPerSize: 0.16
+  LandingShake:
+  - 0.8
+  - 0.9
+  - 1
+  CrumbleShake:
+  - 0.5
+  - 0.6
+  - 0.7
+  BuildingShakeNear: 45
+  BuildingShakeFar: 150
+  HitStopMinimum: 0.045
+  HitStopMaximum: 0.12
+  HitStopFullDamage: 35
+  HitStopKnockout: 0.2
+  HitShakeLightest: 0.5
+  HitShakeHeaviest: 0.92
+  HitShakeFullDamage: 35
+  HitShakeKnockout: 1
+  DebrisColors:
+  - {r: 1, g: 0.97, b: 0.92, a: 1}
+  - {r: 1, g: 0.54, b: 0.48, a: 1}
+  - {r: 0.36, g: 0.52, b: 0.72, a: 1}
+  - {r: 0.71, g: 0.54, b: 1, a: 1}
+  - {r: 1, g: 0.84, b: 0.42, a: 1}
+--- !u!4 &986446503
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 986446500}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
@@ -965,7 +1148,7 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &958254722
+--- !u!1 &1037539929
 GameObject:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -973,281 +1156,9 @@ GameObject:
   m_PrefabAsset: {fileID: 0}
   serializedVersion: 6
   m_Component:
-  - component: {fileID: 958254726}
-  - component: {fileID: 958254725}
-  - component: {fileID: 958254724}
-  - component: {fileID: 958254723}
-  m_Layer: 0
-  m_Name: PreviewCamera
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!114 &958254723
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 958254722}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 7f3da15764e2fde4fab90bf4f926fc92, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: SkylineSquabble::SkylineSquabble.Presentation.PreviewCamera
-  Target: {fileID: 1633622653}
-  Podium: {fileID: 178490258}
---- !u!114 &958254724
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 958254722}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: a79441f348de89743a2939f4d699eac1, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Runtime::UnityEngine.Rendering.Universal.UniversalAdditionalCameraData
-  m_RenderShadows: 1
-  m_RequiresDepthTextureOption: 2
-  m_RequiresOpaqueTextureOption: 2
-  m_CameraType: 0
-  m_Cameras: []
-  m_RendererIndex: -1
-  m_VolumeLayerMask:
-    serializedVersion: 2
-    m_Bits: 1
-  m_VolumeTrigger: {fileID: 0}
-  m_VolumeFrameworkUpdateModeOption: 2
-  m_RenderPostProcessing: 0
-  m_Antialiasing: 0
-  m_AntialiasingQuality: 2
-  m_StopNaN: 0
-  m_Dithering: 0
-  m_ClearDepth: 1
-  m_AllowXRRendering: 1
-  m_AllowHDROutput: 1
-  m_UseScreenCoordOverride: 0
-  m_ScreenSizeOverride: {x: 0, y: 0, z: 0, w: 0}
-  m_ScreenCoordScaleBias: {x: 0, y: 0, z: 0, w: 0}
-  m_RequiresDepthTexture: 0
-  m_RequiresColorTexture: 0
-  m_TaaSettings:
-    m_Quality: 3
-    m_FrameInfluence: 0.1
-    m_JitterScale: 1
-    m_MipBias: 0
-    m_VarianceClampScale: 0.9
-    m_ContrastAdaptiveSharpening: 0
-  m_Version: 2
---- !u!20 &958254725
-Camera:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 958254722}
-  m_Enabled: 1
-  serializedVersion: 2
-  m_ClearFlags: 2
-  m_BackGroundColor: {r: 0.8392157, g: 0.9411765, b: 0.98039216, a: 1}
-  m_projectionMatrixMode: 1
-  m_GateFitMode: 2
-  m_FOVAxisMode: 0
-  m_Iso: 200
-  m_ShutterSpeed: 0.005
-  m_Aperture: 16
-  m_FocusDistance: 10
-  m_FocalLength: 50
-  m_BladeCount: 5
-  m_Curvature: {x: 2, y: 11}
-  m_BarrelClipping: 0.25
-  m_Anamorphism: 0
-  m_SensorSize: {x: 36, y: 24}
-  m_LensShift: {x: 0, y: 0}
-  m_NormalizedViewPortRect:
-    serializedVersion: 2
-    x: 0
-    y: 0
-    width: 1
-    height: 1
-  near clip plane: 0.3
-  far clip plane: 900
-  field of view: 38
-  orthographic: 0
-  orthographic size: 5
-  m_Depth: -6
-  m_CullingMask:
-    serializedVersion: 2
-    m_Bits: 4294967263
-  m_RenderingPath: -1
-  m_TargetTexture: {fileID: 0}
-  m_TargetDisplay: 0
-  m_TargetEye: 3
-  m_HDR: 1
-  m_AllowMSAA: 1
-  m_AllowDynamicResolution: 0
-  m_ForceIntoRT: 0
-  m_OcclusionCulling: 1
-  m_StereoConvergence: 10
-  m_StereoSeparation: 0.022
---- !u!4 &958254726
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 958254722}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &988314458
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 988314461}
-  - component: {fileID: 988314460}
-  - component: {fileID: 988314459}
-  m_Layer: 0
-  m_Name: Environment
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!114 &988314459
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 988314458}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 087f2c6ab06be014dbc39334732bd4ba, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: SkylineSquabble::SkylineSquabble.Presentation.EnvironmentDirector
-  View: {fileID: 666386672}
-  City: {fileID: 0}
-  Sun: {fileID: 1128652996}
-  MainCamera: {fileID: 1942623735}
-  Particles: {fileID: 593690326}
-  Audio: {fileID: 1952206310}
-  Wind: {fileID: 988314460}
---- !u!182 &988314460
-WindZone:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 988314458}
-  m_Enabled: 1
-  m_Mode: 0
-  m_Radius: 20
-  m_WindMain: 1
-  m_WindTurbulence: 1
-  m_WindPulseMagnitude: 0.5
-  m_WindPulseFrequency: 0.01
---- !u!4 &988314461
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 988314458}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &1112752632
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1112752634}
-  - component: {fileID: 1112752633}
-  m_Layer: 0
-  m_Name: HeldWeapons
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!114 &1112752633
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1112752632}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 93043b5fd9ba79d429b670736c899768, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: SkylineSquabble::SkylineSquabble.Presentation.HeldWeaponsView
-  View: {fileID: 666386672}
-  Audio: {fileID: 1952206310}
-  Particles: {fileID: 593690326}
-  HammerPrefab: {fileID: 348048141972109631, guid: 79d33e681e0261d4e92a9d4cc08db662, type: 3}
-  WaterGunPrefab: {fileID: 4044893424579571685, guid: 49538129b45a58449964c96ffcf2d91d, type: 3}
-  DropPrefab: {fileID: 6312919225982414307, guid: 0646a18b5019d4144b7ea676fc92e44e, type: 3}
-  HeldScale: 1.7
-  WaterGunScale: 2.3
-  ArmHoldDirection: {x: 0.2, y: 0.25, z: 1}
-  HammerHoldEuler: {x: 8, y: 0, z: 0}
-  HammerHeadTurn: 90
-  WaterGunHoldEuler: {x: 0, y: 0, z: 0}
-  HammerRestEuler: {x: -25, y: 0, z: 0}
-  NozzleInModel: {x: 0, y: 0.3, z: 1.7}
-  PunchSeconds: 0.25
-  PunchScale: 0.35
-  DropScale: 2.2
-  SpentSplashSize: 0.9
-  GunOnLeft: 0
---- !u!4 &1112752634
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1112752632}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &1128652995
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1128652998}
-  - component: {fileID: 1128652996}
-  - component: {fileID: 1128652997}
+  - component: {fileID: 1037539932}
+  - component: {fileID: 1037539930}
+  - component: {fileID: 1037539931}
   m_Layer: 0
   m_Name: Sun
   m_TagString: Untagged
@@ -1255,13 +1166,13 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!108 &1128652996
+--- !u!108 &1037539930
 Light:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1128652995}
+  m_GameObject: {fileID: 1037539929}
   m_Enabled: 1
   serializedVersion: 12
   m_Type: 1
@@ -1320,13 +1231,13 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
---- !u!114 &1128652997
+--- !u!114 &1037539931
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1128652995}
+  m_GameObject: {fileID: 1037539929}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 474bcb49853aa07438625e644c072ee6, type: 3}
@@ -1349,13 +1260,13 @@ MonoBehaviour:
   m_ShadowLayerMask: 1
   m_RenderingLayers: 1
   m_ShadowRenderingLayers: 1
---- !u!4 &1128652998
+--- !u!4 &1037539932
 Transform:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1128652995}
+  m_GameObject: {fileID: 1037539929}
   serializedVersion: 2
   m_LocalRotation: {x: 0.50539297, y: -0.25501296, z: 0.1593498, w: 0.80879784}
   m_LocalPosition: {x: 0, y: 0, z: 0}
@@ -1364,7 +1275,7 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &1182390832
+--- !u!1 &1065366231
 GameObject:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -1372,59 +1283,30 @@ GameObject:
   m_PrefabAsset: {fileID: 0}
   serializedVersion: 6
   m_Component:
-  - component: {fileID: 1182390834}
-  - component: {fileID: 1182390833}
+  - component: {fileID: 1065366232}
   m_Layer: 0
-  m_Name: TitleLoop
+  m_Name: Look_City
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!320 &1182390833
-PlayableDirector:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1182390832}
-  m_Enabled: 1
-  serializedVersion: 3
-  m_PlayableAsset: {fileID: 11400000, guid: 744ae2b79d59d8e4db3e34790d7cd425, type: 2}
-  m_InitialState: 0
-  m_WrapMode: 1
-  m_DirectorUpdateMode: 1
-  m_InitialTime: 0
-  m_SceneBindings:
-  - key: {fileID: -7993100528718506644, guid: 744ae2b79d59d8e4db3e34790d7cd425, type: 2}
-    value: {fileID: 1942623736}
-  - key: {fileID: 4550068084437322361, guid: 744ae2b79d59d8e4db3e34790d7cd425, type: 2}
-    value: {fileID: 2138304849}
-  - key: {fileID: 6083221239182858737, guid: 744ae2b79d59d8e4db3e34790d7cd425, type: 2}
-    value: {fileID: 1633622652}
-  - key: {fileID: -4181612111399138939, guid: 744ae2b79d59d8e4db3e34790d7cd425, type: 2}
-    value: {fileID: 1860733248}
-  - key: {fileID: -7438404632160883591, guid: 744ae2b79d59d8e4db3e34790d7cd425, type: 2}
-    value: {fileID: 1781533430}
-  m_ExposedReferences:
-    m_References:
-    - b761698cb730cbd4ebd0043d513668d7: {fileID: 652258859}
---- !u!4 &1182390834
+--- !u!4 &1065366232
 Transform:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1182390832}
+  m_GameObject: {fileID: 1065366231}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: 0, y: 30, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1781533432}
+  m_Father: {fileID: 672719225}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &1290627817
+--- !u!1 &1078458544
 GameObject:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -1432,125 +1314,53 @@ GameObject:
   m_PrefabAsset: {fileID: 0}
   serializedVersion: 6
   m_Component:
-  - component: {fileID: 1290627818}
+  - component: {fileID: 1078458546}
+  - component: {fileID: 1078458545}
   m_Layer: 0
-  m_Name: Look_Duel
+  m_Name: HeldWeapons
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!4 &1290627818
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1290627817}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 7, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 1781533432}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &1382194006
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1382194007}
-  - component: {fileID: 1382194008}
-  m_Layer: 0
-  m_Name: ShotB_Flyover_Rig
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &1382194007
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1382194006}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children:
-  - {fileID: 1584238619}
-  m_Father: {fileID: 1781533432}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!95 &1382194008
-Animator:
-  serializedVersion: 7
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1382194006}
-  m_Enabled: 1
-  m_Avatar: {fileID: 0}
-  m_Controller: {fileID: 0}
-  m_CullingMode: 0
-  m_UpdateMode: 0
-  m_ApplyRootMotion: 0
-  m_LinearVelocityBlending: 0
-  m_StabilizeFeet: 0
-  m_AnimatePhysics: 0
-  m_WarningMessage: 
-  m_HasTransformHierarchy: 1
-  m_AllowConstantClipSamplingOptimization: 1
-  m_KeepAnimatorStateOnDisable: 0
-  m_WriteDefaultValuesOnDisable: 0
---- !u!1 &1425411558
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1425411560}
-  - component: {fileID: 1425411559}
-  m_Layer: 0
-  m_Name: FerrisWheelView
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!114 &1425411559
+--- !u!114 &1078458545
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1425411558}
+  m_GameObject: {fileID: 1078458544}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 6f26295551698d94d9e2f4e8239446b5, type: 3}
+  m_Script: {fileID: 11500000, guid: 93043b5fd9ba79d429b670736c899768, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: SkylineSquabble::SkylineSquabble.Presentation.FerrisWheelView
-  View: {fileID: 666386672}
-  Audio: {fileID: 1952206310}
-  Particles: {fileID: 593690326}
-  RollingAxleHeight: 20.4
-  RollRadius: 18
---- !u!4 &1425411560
+  m_EditorClassIdentifier: SkylineSquabble::SkylineSquabble.Presentation.HeldWeaponsView
+  View: {fileID: 654331434}
+  Audio: {fileID: 986446501}
+  Particles: {fileID: 1817658085}
+  HammerPrefab: {fileID: 348048141972109631, guid: 79d33e681e0261d4e92a9d4cc08db662, type: 3}
+  WaterGunPrefab: {fileID: 4044893424579571685, guid: 49538129b45a58449964c96ffcf2d91d, type: 3}
+  DropPrefab: {fileID: 6312919225982414307, guid: 0646a18b5019d4144b7ea676fc92e44e, type: 3}
+  HeldScale: 1.7
+  WaterGunScale: 2.3
+  ArmHoldDirection: {x: 0.2, y: 0.25, z: 1}
+  HammerHoldEuler: {x: 8, y: 0, z: 0}
+  HammerHeadTurn: 90
+  WaterGunHoldEuler: {x: 0, y: 0, z: 0}
+  HammerRestEuler: {x: -25, y: 0, z: 0}
+  NozzleInModel: {x: 0, y: 0.3, z: 1.7}
+  PunchSeconds: 0.25
+  PunchScale: 0.35
+  DropScale: 2.2
+  SpentSplashSize: 0.9
+  GunOnLeft: 0
+--- !u!4 &1078458546
 Transform:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1425411558}
+  m_GameObject: {fileID: 1078458544}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
@@ -1559,207 +1369,216 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &1442332399
+--- !u!1 &1089329712
 GameObject:
-  m_ObjectHideFlags: 3
+  m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   serializedVersion: 6
   m_Component:
-  - component: {fileID: 1442332400}
-  - component: {fileID: 1442332402}
-  - component: {fileID: 1442332401}
+  - component: {fileID: 1089329718}
+  - component: {fileID: 1089329714}
+  - component: {fileID: 1089329716}
+  - component: {fileID: 1089329717}
+  - component: {fileID: 1089329713}
+  - component: {fileID: 1089329715}
   m_Layer: 0
-  m_Name: cm
-  m_TagString: Untagged
+  m_Name: Main Camera
+  m_TagString: MainCamera
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!4 &1442332400
-Transform:
-  m_ObjectHideFlags: 3
+--- !u!114 &1089329713
+MonoBehaviour:
+  m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1442332399}
+  m_GameObject: {fileID: 1089329712}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 27ff3f38f17c6c74a89c572352d1f422, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: SkylineSquabble::SkylineSquabble.Presentation.GameCamera
+  View: {fileID: 1089329714}
+  Sky: {fileID: 1110075180}
+  ThirdPersonFov: 62
+  DashFovBoost: 9
+  AttractFov: 52
+  OutroFov: 46
+  IntroCityFov: 52
+  IntroGimmickFov: 46
+  IntroGimmickLookDrop: 6
+  ShakeDecay: 2.8
+  ShakeDegrees: 2.2
+  PivotHeight: 9.5
+  FollowDistance: 17
+  CarryPivotHeight: 15.5
+  CarryFollowDistance: 26
+  CarrySideOffset: 4
+  TowerCarryFactor: 1.45
+  AimPivotHeight: 7
+  AimFollowDistance: 9
+  AimSideOffset: 5
+  AimSideSpeed: 3
+  AimBlendSpeed: 3
+  AimLevelLookUp: 1
+  MinZoomFactor: 0.55
+  MaxZoomFactor: 1.7
+  ZoomStep: 0.115
+  ZoomSharpness: 10
+  HeightSharpness: 9
+  OutroOrbitRadius: 27
+  OutroHeight: 11
+  OutroLookHeight: 5.4
+  OutroMaxLookUp: 18
+  OutroMaxLookDown: 10
+--- !u!20 &1089329714
+Camera:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1089329712}
+  m_Enabled: 1
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 15, y: -4.5, z: 21.5}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 652258860}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &1442332401
+  m_ClearFlags: 2
+  m_BackGroundColor: {r: 0.8392157, g: 0.9411765, b: 0.98039216, a: 1}
+  m_projectionMatrixMode: 1
+  m_GateFitMode: 2
+  m_FOVAxisMode: 0
+  m_Iso: 200
+  m_ShutterSpeed: 0.005
+  m_Aperture: 16
+  m_FocusDistance: 10
+  m_FocalLength: 50
+  m_BladeCount: 5
+  m_Curvature: {x: 2, y: 11}
+  m_BarrelClipping: 0.25
+  m_Anamorphism: 0
+  m_SensorSize: {x: 36, y: 24}
+  m_LensShift: {x: 0, y: 0}
+  m_NormalizedViewPortRect:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 1
+    height: 1
+  near clip plane: 0.25
+  far clip plane: 2600
+  field of view: 62
+  orthographic: 0
+  orthographic size: 5
+  m_Depth: 0
+  m_CullingMask:
+    serializedVersion: 2
+    m_Bits: 3758096383
+  m_RenderingPath: -1
+  m_TargetTexture: {fileID: 0}
+  m_TargetDisplay: 0
+  m_TargetEye: 3
+  m_HDR: 1
+  m_AllowMSAA: 1
+  m_AllowDynamicResolution: 0
+  m_ForceIntoRT: 0
+  m_OcclusionCulling: 1
+  m_StereoConvergence: 10
+  m_StereoSeparation: 0.022
+--- !u!114 &1089329715
 MonoBehaviour:
-  m_ObjectHideFlags: 3
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1442332399}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 1e8b78ac948f05a46a6d8339a503172b, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Cinemachine::Cinemachine.CinemachineHardLookAt
---- !u!114 &1442332402
-MonoBehaviour:
-  m_ObjectHideFlags: 3
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1442332399}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ac0b09e7857660247b1477e93731de29, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Cinemachine::Cinemachine.CinemachinePipeline
---- !u!1 &1447913658
-GameObject:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1447913659}
-  m_Layer: 0
-  m_Name: Look_Plaza
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &1447913659
+  m_GameObject: {fileID: 1089329712}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 72ece51f2901e7445ab60da3685d6b5f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Cinemachine::Cinemachine.CinemachineBrain
+  m_ShowDebugText: 0
+  m_ShowCameraFrustum: 1
+  m_IgnoreTimeScale: 0
+  m_WorldUpOverride: {fileID: 0}
+  m_UpdateMethod: 1
+  m_BlendUpdateMethod: 1
+  m_DefaultBlend:
+    m_Style: 1
+    m_Time: 0.8
+    m_CustomCurve:
+      serializedVersion: 2
+      m_Curve: []
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+  m_CustomBlends: {fileID: 0}
+  m_CameraCutEvent:
+    m_PersistentCalls:
+      m_Calls: []
+  m_CameraActivatedEvent:
+    m_PersistentCalls:
+      m_Calls: []
+--- !u!114 &1089329716
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1089329712}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a79441f348de89743a2939f4d699eac1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Runtime::UnityEngine.Rendering.Universal.UniversalAdditionalCameraData
+  m_RenderShadows: 1
+  m_RequiresDepthTextureOption: 2
+  m_RequiresOpaqueTextureOption: 2
+  m_CameraType: 0
+  m_Cameras: []
+  m_RendererIndex: -1
+  m_VolumeLayerMask:
+    serializedVersion: 2
+    m_Bits: 1
+  m_VolumeTrigger: {fileID: 0}
+  m_VolumeFrameworkUpdateModeOption: 2
+  m_RenderPostProcessing: 1
+  m_Antialiasing: 0
+  m_AntialiasingQuality: 2
+  m_StopNaN: 0
+  m_Dithering: 0
+  m_ClearDepth: 1
+  m_AllowXRRendering: 1
+  m_AllowHDROutput: 1
+  m_UseScreenCoordOverride: 0
+  m_ScreenSizeOverride: {x: 0, y: 0, z: 0, w: 0}
+  m_ScreenCoordScaleBias: {x: 0, y: 0, z: 0, w: 0}
+  m_RequiresDepthTexture: 0
+  m_RequiresColorTexture: 0
+  m_TaaSettings:
+    m_Quality: 3
+    m_FrameInfluence: 0.1
+    m_JitterScale: 1
+    m_MipBias: 0
+    m_VarianceClampScale: 0.9
+    m_ContrastAdaptiveSharpening: 0
+  m_Version: 2
+--- !u!81 &1089329717
+AudioListener:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1089329712}
+  m_Enabled: 1
+--- !u!4 &1089329718
 Transform:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1447913658}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 9, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 1781533432}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &1584238617
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1584238619}
-  - component: {fileID: 1584238618}
-  m_Layer: 0
-  m_Name: ShotB_Flyover
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!114 &1584238618
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1584238617}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 45e653bab7fb20e499bda25e1b646fea, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Cinemachine::Cinemachine.CinemachineVirtualCamera
-  m_ExcludedPropertiesInInspector:
-  - m_Script
-  m_LockStageInInspector: 
-  m_StreamingVersion: 20170927
-  m_Priority: 10
-  m_StandbyUpdate: 2
-  m_LookAt: {fileID: 1447913659}
-  m_Follow: {fileID: 0}
-  m_Lens:
-    FieldOfView: 58
-    OrthographicSize: 10
-    NearClipPlane: 0.3
-    FarClipPlane: 2600
-    Dutch: 0
-    ModeOverride: 0
-    LensShift: {x: 0, y: 0}
-    GateFit: 2
-    FocusDistance: 10
-    m_SensorSize: {x: 1, y: 1}
-  m_Transitions:
-    m_BlendHint: 0
-    m_InheritPosition: 0
-    m_OnCameraLive:
-      m_PersistentCalls:
-        m_Calls: []
-  m_LegacyBlendHint: 0
-  m_ComponentOwner: {fileID: 1979648466}
---- !u!4 &1584238619
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1584238617}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -170, y: 78, z: -240}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children:
-  - {fileID: 1979648466}
-  m_Father: {fileID: 1382194007}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &1616302959
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1616302961}
-  - component: {fileID: 1616302960}
-  m_Layer: 0
-  m_Name: Sea
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!114 &1616302960
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1616302959}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: b042930b45084a14f85fd53c7ebe1b06, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: SkylineSquabble::SkylineSquabble.Presentation.SeaView
-  View: {fileID: 666386672}
-  WaveMaterial: {fileID: 2100000, guid: 7c07976c962f7884abd4c4a1d2b19c89, type: 2}
-  WaterMaterial: {fileID: 2100000, guid: 703be6000b46f3a4799c438e7811058e, type: 2}
-  Particles: {fileID: 593690326}
-  Audio: {fileID: 1952206310}
---- !u!4 &1616302961
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1616302959}
+  m_GameObject: {fileID: 1089329712}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
@@ -1768,80 +1587,7 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1001 &1633622651
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 0}
-    m_Modifications:
-    - target: {fileID: 2062507638083315207, guid: f99bf6f808406fc45bddf46e6cd9bc38, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: -60
-      objectReference: {fileID: 0}
-    - target: {fileID: 2062507638083315207, guid: f99bf6f808406fc45bddf46e6cd9bc38, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2062507638083315207, guid: f99bf6f808406fc45bddf46e6cd9bc38, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: -60
-      objectReference: {fileID: 0}
-    - target: {fileID: 2062507638083315207, guid: f99bf6f808406fc45bddf46e6cd9bc38, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 2062507638083315207, guid: f99bf6f808406fc45bddf46e6cd9bc38, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2062507638083315207, guid: f99bf6f808406fc45bddf46e6cd9bc38, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2062507638083315207, guid: f99bf6f808406fc45bddf46e6cd9bc38, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2062507638083315207, guid: f99bf6f808406fc45bddf46e6cd9bc38, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2062507638083315207, guid: f99bf6f808406fc45bddf46e6cd9bc38, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2062507638083315207, guid: f99bf6f808406fc45bddf46e6cd9bc38, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4273835581404474877, guid: f99bf6f808406fc45bddf46e6cd9bc38, type: 3}
-      propertyPath: m_Name
-      value: Monster_Mungchi
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: f99bf6f808406fc45bddf46e6cd9bc38, type: 3}
---- !u!95 &1633622652 stripped
-Animator:
-  m_CorrespondingSourceObject: {fileID: 2903285182945553991, guid: f99bf6f808406fc45bddf46e6cd9bc38, type: 3}
-  m_PrefabInstance: {fileID: 1633622651}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &1633622653 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 3225629186418854599, guid: f99bf6f808406fc45bddf46e6cd9bc38, type: 3}
-  m_PrefabInstance: {fileID: 1633622651}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: bdf3d4bc30504f847a3513816ccf29ba, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: SkylineSquabble::SkylineSquabble.Presentation.MonsterView
---- !u!1 &1781533428
+--- !u!1 &1110075179
 GameObject:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -1849,156 +1595,89 @@ GameObject:
   m_PrefabAsset: {fileID: 0}
   serializedVersion: 6
   m_Component:
-  - component: {fileID: 1781533432}
-  - component: {fileID: 1781533431}
-  - component: {fileID: 1781533430}
-  - component: {fileID: 1781533429}
+  - component: {fileID: 1110075180}
+  - component: {fileID: 1110075182}
+  - component: {fileID: 1110075181}
   m_Layer: 0
-  m_Name: Cutscene
+  m_Name: Sky
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!114 &1781533429
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1781533428}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 75669c0242b7f60418aa7a17fa1a805d, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: SkylineSquabble::SkylineSquabble.App.CutsceneDirector
-  Flow: {fileID: 228055712}
-  Timeline: {fileID: 1781533431}
-  Loop: {fileID: 1182390833}
-  Brain: {fileID: 1942623736}
-  Rig: {fileID: 1942623734}
-  Sky: {fileID: 465647059}
-  Particles: {fileID: 593690326}
-  Audio: {fileID: 1952206310}
-  StageFirst: {x: -13, y: -1.5}
-  StageSecond: {x: 13, y: 1.5}
---- !u!114 &1781533430
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1781533428}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: e52de21a22b6dd44c9cc19f810c65059, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Unity.Timeline::UnityEngine.Timeline.SignalReceiver
-  m_Events:
-    m_Signals:
-    - {fileID: 11400000, guid: b178812f74dc67d4c872e3bab39213db, type: 2}
-    - {fileID: 11400000, guid: 2e7aa7ee2a632b941866c96ccc2b1760, type: 2}
-    - {fileID: 11400000, guid: 594892f6ac6e205468eb4b1eb8bd4b54, type: 2}
-    m_Events:
-    - m_PersistentCalls:
-        m_Calls:
-        - m_Target: {fileID: 1781533429}
-          m_TargetAssemblyTypeName: SkylineSquabble.App.CutsceneDirector, SkylineSquabble
-          m_MethodName: ShowTitle
-          m_Mode: 0
-          m_Arguments:
-            m_ObjectArgument: {fileID: 0}
-            m_ObjectArgumentAssemblyTypeName: 
-            m_IntArgument: 0
-            m_FloatArgument: 0
-            m_StringArgument: 
-            m_BoolArgument: 0
-          m_CallState: 2
-    - m_PersistentCalls:
-        m_Calls:
-        - m_Target: {fileID: 1781533429}
-          m_TargetAssemblyTypeName: SkylineSquabble.App.CutsceneDirector, SkylineSquabble
-          m_MethodName: HideTitle
-          m_Mode: 0
-          m_Arguments:
-            m_ObjectArgument: {fileID: 0}
-            m_ObjectArgumentAssemblyTypeName: 
-            m_IntArgument: 0
-            m_FloatArgument: 0
-            m_StringArgument: 
-            m_BoolArgument: 0
-          m_CallState: 2
-    - m_PersistentCalls:
-        m_Calls:
-        - m_Target: {fileID: 1781533429}
-          m_TargetAssemblyTypeName: SkylineSquabble.App.CutsceneDirector, SkylineSquabble
-          m_MethodName: MonstersStomp
-          m_Mode: 0
-          m_Arguments:
-            m_ObjectArgument: {fileID: 0}
-            m_ObjectArgumentAssemblyTypeName: 
-            m_IntArgument: 0
-            m_FloatArgument: 0
-            m_StringArgument: 
-            m_BoolArgument: 0
-          m_CallState: 2
---- !u!320 &1781533431
-PlayableDirector:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1781533428}
-  m_Enabled: 1
-  serializedVersion: 3
-  m_PlayableAsset: {fileID: 11400000, guid: 448f86bb399a20044860e74eb5cf4769, type: 2}
-  m_InitialState: 0
-  m_WrapMode: 0
-  m_DirectorUpdateMode: 1
-  m_InitialTime: 0
-  m_SceneBindings:
-  - key: {fileID: 1313479403729488479, guid: 448f86bb399a20044860e74eb5cf4769, type: 2}
-    value: {fileID: 1942623736}
-  - key: {fileID: 7769153737508822927, guid: 448f86bb399a20044860e74eb5cf4769, type: 2}
-    value: {fileID: 412293291}
-  - key: {fileID: 7284060683930633542, guid: 448f86bb399a20044860e74eb5cf4769, type: 2}
-    value: {fileID: 1382194008}
-  - key: {fileID: -7722237483931448889, guid: 448f86bb399a20044860e74eb5cf4769, type: 2}
-    value: {fileID: 2138304849}
-  - key: {fileID: 1078377498253302595, guid: 448f86bb399a20044860e74eb5cf4769, type: 2}
-    value: {fileID: 1633622652}
-  - key: {fileID: 8896138088338362189, guid: 448f86bb399a20044860e74eb5cf4769, type: 2}
-    value: {fileID: 1860733248}
-  - key: {fileID: 7998428933760638029, guid: 448f86bb399a20044860e74eb5cf4769, type: 2}
-    value: {fileID: 1781533430}
-  m_ExposedReferences:
-    m_References:
-    - 8010c5df7a7bb1048acc629720d43a95: {fileID: 449132815}
-    - 6a05338d9f262c348be347b1c99fd5ab: {fileID: 652258859}
-    - 835d0ce78edfde849baeba3cae19c23b: {fileID: 1584238618}
---- !u!4 &1781533432
+--- !u!4 &1110075180
 Transform:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1781533428}
+  m_GameObject: {fileID: 1110075179}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
-  m_Children:
-  - {fileID: 1182390834}
-  - {fileID: 681216349}
-  - {fileID: 1447913659}
-  - {fileID: 1290627818}
-  - {fileID: 412293290}
-  - {fileID: 1382194007}
-  - {fileID: 2138304848}
+  m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1001 &1860733247
+--- !u!23 &1110075181
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1110075179}
+  m_Enabled: 1
+  m_CastShadows: 0
+  m_ReceiveShadows: 0
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: bd694b2bcd3c6b744a8396c550e39398, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!33 &1110075182
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1110075179}
+  m_Mesh: {fileID: 0}
+--- !u!1001 &1124763002
 PrefabInstance:
   m_ObjectHideFlags: 0
   serializedVersion: 2
@@ -2055,15 +1734,15 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 4c33c4b25cd6e4347821f9d4f47fed08, type: 3}
---- !u!95 &1860733248 stripped
+--- !u!95 &1124763003 stripped
 Animator:
   m_CorrespondingSourceObject: {fileID: 9052612176902513682, guid: 4c33c4b25cd6e4347821f9d4f47fed08, type: 3}
-  m_PrefabInstance: {fileID: 1860733247}
+  m_PrefabInstance: {fileID: 1124763002}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &1860733249 stripped
+--- !u!114 &1124763004 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 6215566035786934274, guid: 4c33c4b25cd6e4347821f9d4f47fed08, type: 3}
-  m_PrefabInstance: {fileID: 1860733247}
+  m_PrefabInstance: {fileID: 1124763002}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 0}
   m_Enabled: 1
@@ -2071,7 +1750,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bdf3d4bc30504f847a3513816ccf29ba, type: 3}
   m_Name: 
   m_EditorClassIdentifier: SkylineSquabble::SkylineSquabble.Presentation.MonsterView
---- !u!1 &1898129423
+--- !u!1 &1425060073
 GameObject:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -2079,62 +1758,144 @@ GameObject:
   m_PrefabAsset: {fileID: 0}
   serializedVersion: 6
   m_Component:
-  - component: {fileID: 1898129425}
-  - component: {fileID: 1898129424}
+  - component: {fileID: 1425060081}
+  - component: {fileID: 1425060079}
+  - component: {fileID: 1425060080}
+  - component: {fileID: 1425060074}
+  - component: {fileID: 1425060078}
+  - component: {fileID: 1425060075}
+  - component: {fileID: 1425060076}
+  - component: {fileID: 1425060077}
   m_Layer: 0
-  m_Name: GroundItems
+  m_Name: GameSystems
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!114 &1898129424
+--- !u!114 &1425060074
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1898129423}
+  m_GameObject: {fileID: 1425060073}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 9d7176e0136377844919814b09b0871e, type: 3}
+  m_Script: {fileID: 11500000, guid: 69e084c07232732418e46ca26e61c798, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: SkylineSquabble::SkylineSquabble.Presentation.GroundItemsView
-  SnackPrefabs:
-  - {fileID: 8888092982676575886, guid: d78b8196dd4a4ab4aa7f9d22e9f1c0ee, type: 3}
-  - {fileID: 7386070197749741792, guid: eab16ab8540d9de45af708090e3d6089, type: 3}
-  - {fileID: 2291013153491029269, guid: 80dcb4f0d172adb4b913686fdd7d9806, type: 3}
-  HammerPrefab: {fileID: 348048141972109631, guid: 79d33e681e0261d4e92a9d4cc08db662, type: 3}
-  WaterGunPrefab: {fileID: 4044893424579571685, guid: 49538129b45a58449964c96ffcf2d91d, type: 3}
-  TicketPrefab: {fileID: 3123175173512499784, guid: f4865423d06bcfe4f8f128e3fbb3af1b, type: 3}
-  RingPrefab: {fileID: 2861339502810360527, guid: 26ed21a7894fc1146afeb3e09b4a9246, type: 3}
-  BubblePrefab: {fileID: 3876128879122389999, guid: 19ea99a9e78653d4186fb3c39607271f, type: 3}
-  View: {fileID: 666386672}
-  Audio: {fileID: 1952206310}
-  Particles: {fileID: 593690326}
-  KindScales:
-  - 1
-  - 1.3
-  - 1.7
-  - 1.5
-  - 1.8
-  - 2.2
-  FloatHeight: 1.6
-  BobHeight: 0.35
-  RiseSeconds: 0.6
-  TurnDegreesPerSecond: 90
-  RingRadius: 2.6
-  BubblePadding: 1.1
-  BubbleClearance: 0.3
-  PopSeconds: 0.15
-  PopGrowth: 1.4
---- !u!4 &1898129425
+  m_EditorClassIdentifier: SkylineSquabble::SkylineSquabble.App.GameFlow
+  Config: {fileID: 11400000, guid: 689bc79151ef8e144af3c06dbe526b55, type: 2}
+  View: {fileID: 654331434}
+  LocalInput: {fileID: 1425060080}
+  Launcher: {fileID: 1425060079}
+  Matchmaker: {fileID: 1425060078}
+  Audio: {fileID: 986446501}
+  Graphics: {fileID: 1425060077}
+  Defence: {fileID: 226528747}
+  TrainingScene: 0
+  Training: {fileID: 0}
+  Tutorial: {fileID: 1425060076}
+  Cutscene: {fileID: 672719222}
+  Maps: {fileID: 1425060075}
+--- !u!114 &1425060075
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1425060073}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d8b523c3e78e3f8408e1ad34d108c1a7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: SkylineSquabble::SkylineSquabble.Presentation.MapLoader
+  Config: {fileID: 11400000, guid: 689bc79151ef8e144af3c06dbe526b55, type: 2}
+  View: {fileID: 654331434}
+--- !u!114 &1425060076
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1425060073}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d0bcc85dce5fc48489c5f9b4ba6f9fb8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: SkylineSquabble::SkylineSquabble.App.TutorialDirector
+  Flow: {fileID: 1425060074}
+  View: {fileID: 654331434}
+  EndingSeconds: 1.6
+--- !u!114 &1425060077
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1425060073}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c58728d7cd006df43ac3f319b3d8b0b9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: SkylineSquabble::SkylineSquabble.Presentation.GraphicsQuality
+  MainCamera: {fileID: 1089329716}
+  PostVolume: {fileID: 1493557754}
+  Environment: {fileID: 1628567693}
+  Particles: {fileID: 1817658085}
+--- !u!114 &1425060078
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1425060073}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8486cd650ad754e45a2bd0801ff0dafb, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: SkylineSquabble::SkylineSquabble.Networking.OnlineMatchmaker
+--- !u!114 &1425060079
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1425060073}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b0a3481710d5d1545ba714d494650624, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: SkylineSquabble::SkylineSquabble.Networking.SessionLauncher
+  Network: {fileID: 0}
+  Transport: {fileID: 0}
+  SessionPrefab: {fileID: 4427528516618190839, guid: 7e0c07e4a4403434cbc947a343840fbe, type: 3}
+--- !u!114 &1425060080
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1425060073}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7c619e558d987d441b4079f2648f7e67, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: SkylineSquabble::SkylineSquabble.Input.LocalPlayerInput
+  MouseSensitivity: 0.14
+  StickDegreesPerSecond: 170
+  TurnShownSeconds: 0.2
+  Assist: {fileID: 11400000, guid: 72077bc03bfe1af429e5caea51240a20, type: 2}
+  PadZoomStepsPerSecond: 5
+  TouchDegreesPerScreenHeight: 150
+  TankAimColumnHeight: 10
+--- !u!4 &1425060081
 Transform:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1898129423}
+  m_GameObject: {fileID: 1425060073}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
@@ -2143,7 +1904,7 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &1942623733
+--- !u!1 &1493557753
 GameObject:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -2151,71 +1912,312 @@ GameObject:
   m_PrefabAsset: {fileID: 0}
   serializedVersion: 6
   m_Component:
-  - component: {fileID: 1942623739}
-  - component: {fileID: 1942623735}
-  - component: {fileID: 1942623737}
-  - component: {fileID: 1942623738}
-  - component: {fileID: 1942623734}
-  - component: {fileID: 1942623736}
+  - component: {fileID: 1493557755}
+  - component: {fileID: 1493557754}
   m_Layer: 0
-  m_Name: Main Camera
-  m_TagString: MainCamera
+  m_Name: PostVolume
+  m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!114 &1942623734
+--- !u!114 &1493557754
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1942623733}
+  m_GameObject: {fileID: 1493557753}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 27ff3f38f17c6c74a89c572352d1f422, type: 3}
+  m_Script: {fileID: 11500000, guid: 172515602e62fb746b5d573b38a5fe58, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: SkylineSquabble::SkylineSquabble.Presentation.GameCamera
-  View: {fileID: 1942623735}
-  Sky: {fileID: 465647059}
-  ThirdPersonFov: 62
-  DashFovBoost: 9
-  AttractFov: 52
-  OutroFov: 46
-  IntroCityFov: 52
-  IntroGimmickFov: 46
-  IntroGimmickLookDrop: 6
-  ShakeDecay: 2.8
-  ShakeDegrees: 2.2
-  PivotHeight: 9.5
-  FollowDistance: 17
-  CarryPivotHeight: 15.5
-  CarryFollowDistance: 26
-  CarrySideOffset: 4
-  TowerCarryFactor: 1.45
-  AimPivotHeight: 7
-  AimFollowDistance: 9
-  AimSideOffset: 5
-  AimSideSpeed: 3
-  AimBlendSpeed: 3
-  AimLevelLookUp: 1
-  MinZoomFactor: 0.55
-  MaxZoomFactor: 1.7
-  ZoomStep: 0.115
-  ZoomSharpness: 10
-  HeightSharpness: 9
-  OutroOrbitRadius: 27
-  OutroHeight: 11
-  OutroLookHeight: 5.4
-  OutroMaxLookUp: 18
-  OutroMaxLookDown: 10
---- !u!20 &1942623735
+  m_EditorClassIdentifier: Unity.RenderPipelines.Core.Runtime::UnityEngine.Rendering.Volume
+  m_IsGlobal: 1
+  priority: 0
+  blendDistance: 0
+  weight: 1
+  sharedProfile: {fileID: 11400000, guid: 0a5653b5d370cf440903c96d04369e12, type: 2}
+--- !u!4 &1493557755
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1493557753}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1515030953
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1515030955}
+  - component: {fileID: 1515030954}
+  m_Layer: 0
+  m_Name: TitleLoop
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!320 &1515030954
+PlayableDirector:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1515030953}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_PlayableAsset: {fileID: 11400000, guid: 744ae2b79d59d8e4db3e34790d7cd425, type: 2}
+  m_InitialState: 0
+  m_WrapMode: 1
+  m_DirectorUpdateMode: 1
+  m_InitialTime: 0
+  m_SceneBindings:
+  - key: {fileID: 7639908858943616722, guid: 744ae2b79d59d8e4db3e34790d7cd425, type: 2}
+    value: {fileID: 1089329715}
+  - key: {fileID: -6711424183391812633, guid: 744ae2b79d59d8e4db3e34790d7cd425, type: 2}
+    value: {fileID: 1634053619}
+  - key: {fileID: 6455320563018264218, guid: 744ae2b79d59d8e4db3e34790d7cd425, type: 2}
+    value: {fileID: 854047128}
+  - key: {fileID: -7539657810317341184, guid: 744ae2b79d59d8e4db3e34790d7cd425, type: 2}
+    value: {fileID: 1124763003}
+  - key: {fileID: 1862526010750315440, guid: 744ae2b79d59d8e4db3e34790d7cd425, type: 2}
+    value: {fileID: 672719223}
+  m_ExposedReferences:
+    m_References:
+    - 1732e510b54daf6409aea24e85f014ce: {fileID: 369861821}
+--- !u!4 &1515030955
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1515030953}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 672719225}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1628567692
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1628567695}
+  - component: {fileID: 1628567694}
+  - component: {fileID: 1628567693}
+  m_Layer: 0
+  m_Name: Environment
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1628567693
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1628567692}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 087f2c6ab06be014dbc39334732bd4ba, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: SkylineSquabble::SkylineSquabble.Presentation.EnvironmentDirector
+  View: {fileID: 654331434}
+  City: {fileID: 0}
+  Sun: {fileID: 1037539930}
+  MainCamera: {fileID: 1089329714}
+  Particles: {fileID: 1817658085}
+  Audio: {fileID: 986446501}
+  Wind: {fileID: 1628567694}
+--- !u!182 &1628567694
+WindZone:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1628567692}
+  m_Enabled: 1
+  m_Mode: 0
+  m_Radius: 20
+  m_WindMain: 1
+  m_WindTurbulence: 1
+  m_WindPulseMagnitude: 0.5
+  m_WindPulseFrequency: 0.01
+--- !u!4 &1628567695
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1628567692}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1634053617
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1634053618}
+  - component: {fileID: 1634053619}
+  m_Layer: 0
+  m_Name: ShotC_Duel_Rig
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1634053618
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1634053617}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 369861822}
+  m_Father: {fileID: 672719225}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!95 &1634053619
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1634053617}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 0}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
+--- !u!1 &1752684469
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1752684473}
+  - component: {fileID: 1752684472}
+  - component: {fileID: 1752684471}
+  - component: {fileID: 1752684470}
+  m_Layer: 0
+  m_Name: PreviewCamera
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1752684470
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1752684469}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7f3da15764e2fde4fab90bf4f926fc92, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: SkylineSquabble::SkylineSquabble.Presentation.PreviewCamera
+  Target: {fileID: 854047129}
+  Podium: {fileID: 2006474739}
+--- !u!114 &1752684471
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1752684469}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a79441f348de89743a2939f4d699eac1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Runtime::UnityEngine.Rendering.Universal.UniversalAdditionalCameraData
+  m_RenderShadows: 1
+  m_RequiresDepthTextureOption: 2
+  m_RequiresOpaqueTextureOption: 2
+  m_CameraType: 0
+  m_Cameras: []
+  m_RendererIndex: -1
+  m_VolumeLayerMask:
+    serializedVersion: 2
+    m_Bits: 1
+  m_VolumeTrigger: {fileID: 0}
+  m_VolumeFrameworkUpdateModeOption: 2
+  m_RenderPostProcessing: 0
+  m_Antialiasing: 0
+  m_AntialiasingQuality: 2
+  m_StopNaN: 0
+  m_Dithering: 0
+  m_ClearDepth: 1
+  m_AllowXRRendering: 1
+  m_AllowHDROutput: 1
+  m_UseScreenCoordOverride: 0
+  m_ScreenSizeOverride: {x: 0, y: 0, z: 0, w: 0}
+  m_ScreenCoordScaleBias: {x: 0, y: 0, z: 0, w: 0}
+  m_RequiresDepthTexture: 0
+  m_RequiresColorTexture: 0
+  m_TaaSettings:
+    m_Quality: 3
+    m_FrameInfluence: 0.1
+    m_JitterScale: 1
+    m_MipBias: 0
+    m_VarianceClampScale: 0.9
+    m_ContrastAdaptiveSharpening: 0
+  m_Version: 2
+--- !u!20 &1752684472
 Camera:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1942623733}
+  m_GameObject: {fileID: 1752684469}
   m_Enabled: 1
   serializedVersion: 2
   m_ClearFlags: 2
@@ -2240,15 +2242,15 @@ Camera:
     y: 0
     width: 1
     height: 1
-  near clip plane: 0.25
-  far clip plane: 2600
-  field of view: 62
+  near clip plane: 0.3
+  far clip plane: 900
+  field of view: 38
   orthographic: 0
   orthographic size: 5
-  m_Depth: 0
+  m_Depth: -6
   m_CullingMask:
     serializedVersion: 2
-    m_Bits: 3758096383
+    m_Bits: 4294967263
   m_RenderingPath: -1
   m_TargetTexture: {fileID: 0}
   m_TargetDisplay: 0
@@ -2260,99 +2262,13 @@ Camera:
   m_OcclusionCulling: 1
   m_StereoConvergence: 10
   m_StereoSeparation: 0.022
---- !u!114 &1942623736
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1942623733}
-  m_Enabled: 0
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 72ece51f2901e7445ab60da3685d6b5f, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Cinemachine::Cinemachine.CinemachineBrain
-  m_ShowDebugText: 0
-  m_ShowCameraFrustum: 1
-  m_IgnoreTimeScale: 0
-  m_WorldUpOverride: {fileID: 0}
-  m_UpdateMethod: 1
-  m_BlendUpdateMethod: 1
-  m_DefaultBlend:
-    m_Style: 1
-    m_Time: 0.8
-    m_CustomCurve:
-      serializedVersion: 2
-      m_Curve: []
-      m_PreInfinity: 2
-      m_PostInfinity: 2
-      m_RotationOrder: 4
-  m_CustomBlends: {fileID: 0}
-  m_CameraCutEvent:
-    m_PersistentCalls:
-      m_Calls: []
-  m_CameraActivatedEvent:
-    m_PersistentCalls:
-      m_Calls: []
---- !u!114 &1942623737
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1942623733}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: a79441f348de89743a2939f4d699eac1, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Runtime::UnityEngine.Rendering.Universal.UniversalAdditionalCameraData
-  m_RenderShadows: 1
-  m_RequiresDepthTextureOption: 2
-  m_RequiresOpaqueTextureOption: 2
-  m_CameraType: 0
-  m_Cameras: []
-  m_RendererIndex: -1
-  m_VolumeLayerMask:
-    serializedVersion: 2
-    m_Bits: 1
-  m_VolumeTrigger: {fileID: 0}
-  m_VolumeFrameworkUpdateModeOption: 2
-  m_RenderPostProcessing: 1
-  m_Antialiasing: 0
-  m_AntialiasingQuality: 2
-  m_StopNaN: 0
-  m_Dithering: 0
-  m_ClearDepth: 1
-  m_AllowXRRendering: 1
-  m_AllowHDROutput: 1
-  m_UseScreenCoordOverride: 0
-  m_ScreenSizeOverride: {x: 0, y: 0, z: 0, w: 0}
-  m_ScreenCoordScaleBias: {x: 0, y: 0, z: 0, w: 0}
-  m_RequiresDepthTexture: 0
-  m_RequiresColorTexture: 0
-  m_TaaSettings:
-    m_Quality: 3
-    m_FrameInfluence: 0.1
-    m_JitterScale: 1
-    m_MipBias: 0
-    m_VarianceClampScale: 0.9
-    m_ContrastAdaptiveSharpening: 0
-  m_Version: 2
---- !u!81 &1942623738
-AudioListener:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1942623733}
-  m_Enabled: 1
---- !u!4 &1942623739
+--- !u!4 &1752684473
 Transform:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1942623733}
+  m_GameObject: {fileID: 1752684469}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
@@ -2361,7 +2277,7 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &1952206309
+--- !u!1 &1817658084
 GameObject:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -2369,81 +2285,35 @@ GameObject:
   m_PrefabAsset: {fileID: 0}
   serializedVersion: 6
   m_Component:
-  - component: {fileID: 1952206312}
-  - component: {fileID: 1952206310}
-  - component: {fileID: 1952206311}
+  - component: {fileID: 1817658086}
+  - component: {fileID: 1817658085}
   m_Layer: 0
-  m_Name: Feedback
+  m_Name: Particles
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!114 &1952206310
+--- !u!114 &1817658085
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1952206309}
+  m_GameObject: {fileID: 1817658084}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 6bc76b35e6d5b074dba0d2efcd71e177, type: 3}
+  m_Script: {fileID: 11500000, guid: 1ea07da353bc8c146aa72f00173fdb3f, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: SkylineSquabble::SkylineSquabble.Presentation.AudioDirector
-  Bank: {fileID: 11400000, guid: 5041fa3aca2e5fa4890afabf4ef32bc7, type: 2}
---- !u!114 &1952206311
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1952206309}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 386173001269f4843a3c0dfe3274545a, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: SkylineSquabble::SkylineSquabble.Presentation.FeedbackDirector
-  View: {fileID: 666386672}
-  CameraRig: {fileID: 1942623734}
-  Audio: {fileID: 1952206310}
-  Particles: {fileID: 593690326}
-  DebrisPrefab: {fileID: 7511054892067660221, guid: a731917320b6c6a4e99dc34ab024a2fe, type: 3}
-  PuffPrefab: {fileID: 5897725600141713472, guid: a8ac588b16e98c74299efb221a926428, type: 3}
-  WavePrefab: {fileID: 2861339502810360527, guid: 26ed21a7894fc1146afeb3e09b4a9246, type: 3}
-  GrabRumblePitch: 1.12
-  GrabRumblePitchPerSize: 0.16
-  LandingShake:
-  - 0.8
-  - 0.9
-  - 1
-  CrumbleShake:
-  - 0.5
-  - 0.6
-  - 0.7
-  BuildingShakeNear: 45
-  BuildingShakeFar: 150
-  HitStopMinimum: 0.045
-  HitStopMaximum: 0.12
-  HitStopFullDamage: 35
-  HitStopKnockout: 0.2
-  HitShakeLightest: 0.5
-  HitShakeHeaviest: 0.92
-  HitShakeFullDamage: 35
-  HitShakeKnockout: 1
-  DebrisColors:
-  - {r: 1, g: 0.97, b: 0.92, a: 1}
-  - {r: 1, g: 0.54, b: 0.48, a: 1}
-  - {r: 0.36, g: 0.52, b: 0.72, a: 1}
-  - {r: 0.71, g: 0.54, b: 1, a: 1}
-  - {r: 1, g: 0.84, b: 0.42, a: 1}
---- !u!4 &1952206312
+  m_EditorClassIdentifier: SkylineSquabble::SkylineSquabble.Presentation.ParticleFx
+  ParticleMaterial: {fileID: 2100000, guid: ec2692dd3373d084a9d2ad8a779b8ab6, type: 2}
+--- !u!4 &1817658086
 Transform:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1952206309}
+  m_GameObject: {fileID: 1817658084}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
@@ -2452,7 +2322,78 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &1979648465
+--- !u!1 &1947910000
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1947910002}
+  - component: {fileID: 1947910001}
+  m_Layer: 0
+  m_Name: NewsHelicopterView
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1947910001
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1947910000}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 13c18cbceb0c73a4dae7d0d3e2ef856b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: SkylineSquabble::SkylineSquabble.Presentation.NewsHelicopterView
+  View: {fileID: 654331434}
+  Quality: {fileID: 1425060077}
+  HelicopterPrefab: {fileID: 4902561960423133152, guid: e8fa82a6bce9d0a4b870b3570c17a101, type: 3}
+  ScreenPrefab: {fileID: 6753177543830439557, guid: 33f05053d3ccb6940b9da29c8343143d, type: 3}
+  ScreenMaterial: {fileID: 2100000, guid: 86865822cd0139b4fbb93b9f49e67de4, type: 2}
+  OrbitRadius: 100
+  WidestRound: 260
+  RoundSharpness: 1.2
+  OrbitDegreesPerSecond: 10
+  Clearance: 18
+  LowestFlight: 60
+  MiddleSharpness: 1.2
+  LookSharpness: 3
+  LookAtHeight: 5
+  MainRotorTurnsPerSecond: 3.5
+  TailRotorTurnsPerSecond: 6
+  NarrowestView: 14
+  WidestView: 54
+  ViewMargin: 16
+  ZoomSharpness: 1.5
+  PicturesPerSecond:
+  - 6
+  - 10
+  - 15
+  PictureRows: 90000000d800000020010000
+  ScreenHeightShare: 0.72
+  ScreenOff: 0.15
+--- !u!4 &1947910002
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1947910000}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1961186995
 GameObject:
   m_ObjectHideFlags: 3
   m_CorrespondingSourceObject: {fileID: 0}
@@ -2460,9 +2401,9 @@ GameObject:
   m_PrefabAsset: {fileID: 0}
   serializedVersion: 6
   m_Component:
-  - component: {fileID: 1979648466}
-  - component: {fileID: 1979648468}
-  - component: {fileID: 1979648467}
+  - component: {fileID: 1961186996}
+  - component: {fileID: 1961186998}
+  - component: {fileID: 1961186997}
   m_Layer: 0
   m_Name: cm
   m_TagString: Untagged
@@ -2470,46 +2411,46 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!4 &1979648466
+--- !u!4 &1961186996
 Transform:
   m_ObjectHideFlags: 3
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1979648465}
+  m_GameObject: {fileID: 1961186995}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 170, y: -78, z: 240}
+  m_LocalPosition: {x: 480, y: -72.2298, z: 434}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1584238619}
+  m_Father: {fileID: 162985041}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &1979648467
+--- !u!114 &1961186997
 MonoBehaviour:
   m_ObjectHideFlags: 3
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1979648465}
+  m_GameObject: {fileID: 1961186995}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 1e8b78ac948f05a46a6d8339a503172b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Cinemachine::Cinemachine.CinemachineHardLookAt
---- !u!114 &1979648468
+--- !u!114 &1961186998
 MonoBehaviour:
   m_ObjectHideFlags: 3
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1979648465}
+  m_GameObject: {fileID: 1961186995}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: ac0b09e7857660247b1477e93731de29, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Cinemachine::Cinemachine.CinemachinePipeline
---- !u!1 &1989094517
+--- !u!1 &1992979757
 GameObject:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -2517,86 +2458,39 @@ GameObject:
   m_PrefabAsset: {fileID: 0}
   serializedVersion: 6
   m_Component:
-  - component: {fileID: 1989094519}
-  - component: {fileID: 1989094518}
+  - component: {fileID: 1992979758}
+  - component: {fileID: 1992979759}
   m_Layer: 0
-  m_Name: GameUI
+  m_Name: ShotB_Flyover_Rig
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!114 &1989094518
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1989094517}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: dadc724a0a458e74ebb4a1690def8838, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: SkylineSquabble::SkylineSquabble.UI.GameUI
-  Training: {fileID: 0}
-  Flow: {fileID: 228055712}
-  Audio: {fileID: 1952206310}
---- !u!4 &1989094519
+--- !u!4 &1992979758
 Transform:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1989094517}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &2138304847
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 2138304848}
-  - component: {fileID: 2138304849}
-  m_Layer: 0
-  m_Name: ShotC_Duel_Rig
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &2138304848
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2138304847}
+  m_GameObject: {fileID: 1992979757}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
-  - {fileID: 652258860}
-  m_Father: {fileID: 1781533432}
+  - {fileID: 675739348}
+  m_Father: {fileID: 672719225}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!95 &2138304849
+--- !u!95 &1992979759
 Animator:
   serializedVersion: 7
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2138304847}
+  m_GameObject: {fileID: 1992979757}
   m_Enabled: 1
   m_Avatar: {fileID: 0}
   m_Controller: {fileID: 0}
@@ -2611,27 +2505,206 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!1 &1993594354
+GameObject:
+  m_ObjectHideFlags: 3
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1993594355}
+  - component: {fileID: 1993594357}
+  - component: {fileID: 1993594356}
+  m_Layer: 0
+  m_Name: cm
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1993594355
+Transform:
+  m_ObjectHideFlags: 3
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1993594354}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 15, y: -4.5, z: 21.5}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 369861822}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1993594356
+MonoBehaviour:
+  m_ObjectHideFlags: 3
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1993594354}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1e8b78ac948f05a46a6d8339a503172b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Cinemachine::Cinemachine.CinemachineHardLookAt
+--- !u!114 &1993594357
+MonoBehaviour:
+  m_ObjectHideFlags: 3
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1993594354}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ac0b09e7857660247b1477e93731de29, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Cinemachine::Cinemachine.CinemachinePipeline
+--- !u!1 &2006474738
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2006474741}
+  - component: {fileID: 2006474740}
+  - component: {fileID: 2006474739}
+  m_Layer: 29
+  m_Name: PreviewPodium
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 0
+--- !u!23 &2006474739
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2006474738}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 50a7d681ffc19f845b0c8189e3467fc1, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!33 &2006474740
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2006474738}
+  m_Mesh: {fileID: 4300000, guid: 49c2eb501ae9c35459339bedfb645434, type: 2}
+--- !u!4 &2006474741
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2006474738}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &2046288318
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2046288319}
+  m_Layer: 0
+  m_Name: Look_Duel
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2046288319
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2046288318}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 7, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 672719225}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
   m_Roots:
-  - {fileID: 1942623739}
-  - {fileID: 465647059}
-  - {fileID: 1128652998}
-  - {fileID: 1633622651}
-  - {fileID: 1860733247}
-  - {fileID: 666386673}
-  - {fileID: 1898129425}
-  - {fileID: 1112752634}
-  - {fileID: 1425411560}
-  - {fileID: 1616302961}
-  - {fileID: 228055719}
-  - {fileID: 1952206312}
-  - {fileID: 593690327}
-  - {fileID: 898303224}
-  - {fileID: 988314461}
-  - {fileID: 958254726}
-  - {fileID: 178490260}
-  - {fileID: 1989094519}
-  - {fileID: 445852849}
-  - {fileID: 1781533432}
+  - {fileID: 1089329718}
+  - {fileID: 1110075180}
+  - {fileID: 1037539932}
+  - {fileID: 854047127}
+  - {fileID: 1124763002}
+  - {fileID: 654331435}
+  - {fileID: 104890544}
+  - {fileID: 1078458546}
+  - {fileID: 291599759}
+  - {fileID: 1947910002}
+  - {fileID: 579635625}
+  - {fileID: 1425060081}
+  - {fileID: 986446503}
+  - {fileID: 1817658086}
+  - {fileID: 1493557755}
+  - {fileID: 1628567695}
+  - {fileID: 1752684473}
+  - {fileID: 2006474741}
+  - {fileID: 40323440}
+  - {fileID: 226528748}
+  - {fileID: 672719225}

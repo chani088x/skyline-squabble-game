@@ -767,6 +767,84 @@ namespace SkylineSquabble.EditorTools
             return SavePrefab(instance, "GroundBubble").GetComponent<MeshRenderer>();
         }
 
+        /// <summary>
+        /// The news helicopter (story 132): antonmoek's "Low Poly Helicopter" (CC Attribution), prepared from its
+        /// unchanged file by <see cref="NewsHelicopterModel"/>, with the camera pod modelled in Blender
+        /// (tools/blender/broadcast.py) under its nose and the camera that films the fight inside the pod. The
+        /// camera is off: <see cref="NewsHelicopterView"/> switches it on for the frames it draws a picture.
+        /// </summary>
+        static NewsHelicopter BuildNewsHelicopterPrefab(Material toon)
+        {
+            NewsHelicopterModel.Parts parts = NewsHelicopterModel.Load();
+            var root = new GameObject("NewsHelicopter") { layer = NewsBroadcast.Layer };
+            NewsHelicopter helicopter = root.AddComponent<NewsHelicopter>();
+            AddSkyPart(root, "Body", Vector3.zero, parts.Body, toon);
+            helicopter.MainRotor = AddSkyPart(root, "MainRotor", parts.MainHub, parts.MainRotor, toon);
+            helicopter.TailRotor = AddSkyPart(root, "TailRotor", parts.TailHub, parts.TailRotor, toon);
+            helicopter.MainAxis = parts.MainAxis;
+            helicopter.TailAxis = parts.TailAxis;
+            helicopter.Pod = AddSkyPart(root, "Pod", parts.PodPlace, PropModels.Load("Broadcast", "BroadcastPod"), toon);
+
+            // The camera sits at the lens, looking along it. No listener: the game's own camera hears for the scene.
+            var cameraObject = new GameObject("FeedCamera") { layer = NewsBroadcast.Layer };
+            cameraObject.transform.SetParent(helicopter.Pod, false);
+            cameraObject.transform.localPosition = new Vector3(0f, 0f, NewsFeedLens);
+            Camera feed = cameraObject.AddComponent<Camera>();
+            feed.enabled = false;
+            feed.depth = -10f;
+            feed.fieldOfView = 30f;
+            feed.nearClipPlane = 2f;
+            feed.farClipPlane = 900f;
+            feed.allowHDR = false;
+            feed.allowMSAA = false;
+            feed.useOcclusionCulling = false;
+            UniversalAdditionalCameraData feedData = cameraObject.AddComponent<UniversalAdditionalCameraData>();
+            feedData.renderShadows = false;
+            feedData.renderPostProcessing = false;
+            feedData.requiresColorOption = CameraOverrideOption.Off;
+            feedData.requiresDepthOption = CameraOverrideOption.Off;
+            feedData.antialiasing = AntialiasingMode.None;
+            feedData.dithering = false;
+            helicopter.Feed = feed;
+            return SavePrefab(root, "NewsHelicopter").GetComponent<NewsHelicopter>();
+        }
+
+        /// <summary>How far out along the pod's lens the camera sits: at its glass (broadcast.py POD_RADIUS * 1.3).</summary>
+        const float NewsFeedLens = 0.91f;
+
+        /// <summary>A part of something in the sky: a mesh at a place, no shadow down on the city.</summary>
+        static Transform AddSkyPart(GameObject parent, string name, Vector3 place, Mesh mesh, Material material)
+        {
+            var part = new GameObject(name) { layer = parent.layer };
+            part.transform.SetParent(parent.transform, false);
+            part.transform.localPosition = place;
+            MeshRenderer renderer = AddMesh(part, SaveMesh(mesh), material);
+            renderer.shadowCastingMode = ShadowCastingMode.Off;
+            return part.transform;
+        }
+
+        /// <summary>
+        /// A tower's big screen (story 132): the casing modelled in Blender (tools/blender/broadcast.py) and, inside
+        /// its opening, the sheet the helicopter's picture shows on. The sheet is a picture's surface, so it is
+        /// made here and not modelled.
+        /// </summary>
+        static BroadcastScreen BuildBroadcastScreenPrefab(Material toon, Material picture)
+        {
+            var root = new GameObject("BroadcastScreen") { layer = NewsBroadcast.Layer };
+            BroadcastScreen screen = root.AddComponent<BroadcastScreen>();
+            var frame = new GameObject("Frame") { layer = NewsBroadcast.Layer };
+            frame.transform.SetParent(root.transform, false);
+            screen.Frame = AddMesh(frame, SaveMesh(PropModels.Load("Broadcast", "BroadcastFrame")), toon);
+            var face = new GameObject("Face") { layer = NewsBroadcast.Layer };
+            face.transform.SetParent(root.transform, false);
+            face.transform.localPosition = new Vector3(0f, 0f, NewsBroadcast.FaceDepth);
+            MeshRenderer faceRenderer = AddMesh(face, SaveMesh(NewsBroadcast.BuildFace()), picture);
+            faceRenderer.shadowCastingMode = ShadowCastingMode.Off;
+            faceRenderer.receiveShadows = false;
+            screen.Face = faceRenderer;
+            return SavePrefab(root, "BroadcastScreen").GetComponent<BroadcastScreen>();
+        }
+
         static void BuildScene(
             GameConfig config,
             Materials materials,
@@ -891,6 +969,15 @@ namespace SkylineSquabble.EditorTools
             wheelView.View = gameView;
             gameView.Wheel = wheelView;
 
+            // The news helicopter and the towers' big screens (story 132): our teammate's helicopter camera, in the game.
+            var newsObject = new GameObject("NewsHelicopterView");
+            NewsHelicopterView news = newsObject.AddComponent<NewsHelicopterView>();
+            news.View = gameView;
+            news.HelicopterPrefab = BuildNewsHelicopterPrefab(materials.Toon);
+            news.ScreenMaterial = EnsureMaterial("BroadcastScreen", AssetDatabase.LoadAssetAtPath<Shader>(Root + "/Shaders/BroadcastScreen.shader"));
+            news.ScreenPrefab = BuildBroadcastScreenPrefab(materials.Toon, news.ScreenMaterial);
+            gameView.News = news;
+
             // The sea sweeping in as a great wave, the world border, and its next line (story 084).
             var seaObject = new GameObject("Sea");
             SeaView seaView = seaObject.AddComponent<SeaView>();
@@ -1011,6 +1098,7 @@ namespace SkylineSquabble.EditorTools
             graphics.Environment = environment;
             graphics.Particles = particles;
             flow.Graphics = graphics;
+            news.Quality = graphics;
 
             var uiObject = new GameObject("GameUI");
             GameUI gameUi = uiObject.AddComponent<GameUI>();

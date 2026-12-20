@@ -19,7 +19,7 @@ able to view or fork this repository on GitHub grants no other license.
 
 2. THIRD-PARTY MATERIAL
 
-Fonts, music and sound effects by other authors, in Assets/ThirdParty/,
+Fonts, music, sound effects and a 3D model by other authors, in Assets/ThirdParty/,
 keep their own licenses, listed with their sources
 in THIRD-PARTY-NOTICES.md. Assets/TutorialInfo/ and Assets/Readme.asset
 came with Unity's project template.
